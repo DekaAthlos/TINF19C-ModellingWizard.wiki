@@ -140,11 +140,11 @@ The "Delete" button under Generic Data and Interfaces is currently not working. 
 _Figure 16 F70_
 # 5. Bug Fixes <a name="B"/>
 ## 5.1.	/BUG10/Generic Information Exception <a name="B1"/>
-See the issue tracker at this link. [2]
+See the issue tracker at this link. [[2](#Ref)]
 ## 5.2.	/BUG20/Electrical Interfaces Exception <a name="B2"/>
-See the issue tracker at this link. [3]
+See the issue tracker at this link. [[3](#Ref)]
 ## 5.3.	/BUG30/Generic Information Table Exception <a name="B3"/>
-See the issue tracker at this link. [4]
+See the issue tracker at this link. [[4](#Ref)]
 # 6. Figures <a name="Figures"/>
 Figure 1 NF10
 
