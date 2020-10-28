@@ -1,4 +1,4 @@
-# Contents
+#### Table of Contents
 * [1. Goal](#Goal)
 * [2. Use Cases](#UC)
 * [3. Non-functional Requirements](#NF)
