@@ -118,8 +118,8 @@ _Figure 13 F30_2_
 The selection of CAEX 2.15 and CAEX 3.0 as output format should be implemented.
 ## 4.5.	/F50/Parameter Requirements <a name="F5"/>
 As shown in Figure 14, other mandatory attributes should be highlighted in red. These are those required by the minimum rules for AML-DDs.
-The following attributes are mandatory:
 
+The following attributes are mandatory: 
 Manufacturer, 
 ManufacturerURI, 
 Model
