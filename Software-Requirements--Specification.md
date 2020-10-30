@@ -73,7 +73,7 @@ The entire space should be used to display the work area more clearly.
 
 ![image](https://user-images.githubusercontent.com/72601495/97447737-26805000-1930-11eb-8432-53e111255cac.png)
 
-_Figure 1 NF10_
+_Figure 9 NF10_
 
 As shown in Figure 1, the area highlighted with a red cross should also be used.
 ## 3.2.	/NF20/ Load Attributes <a name="NF2"/>
@@ -81,7 +81,7 @@ When a file is loaded the attributes of the element should be displayed directly
 
 ![image](https://user-images.githubusercontent.com/72601495/97448183-a9090f80-1930-11eb-8324-a3ad96ee80aa.png)
 
-_Figure 2 NF20_
+_Figure 10 NF20_
 
 As you can see in Figure 2, when you load a file, the attributes are not displayed directly and you would have to press 2 clicks to display them.
 ## 3.3.	/NF30/ Application Load Toolbar <a name="NF3"/>
@@ -89,68 +89,68 @@ When you open the application for the first time, the right toolbar should not b
  
 ![image](https://user-images.githubusercontent.com/72601495/97448497-000ee480-1931-11eb-9a9b-ca0a2596a89c.png)
 
-_Figure 3 NF30_
+_Figure 11 NF30_
 ## 3.4.	/NF40/Application Load Window Sizing <a name="NF4"/>
 When you start the application for the first time, it will be displayed very small, see Figure 4, but it should be displayed in full screen mode.
  
 ![image](https://user-images.githubusercontent.com/72601495/97448911-6e53a700-1931-11eb-86e4-b5e664c82480.png)
 
-_Figure 4 NF40_
+_Figure 12 NF40_
 ## 3.5.	/NF50/Rename Documents <a name="NF5"/>
 The tab Documents from Figure 5 should be renamed to Attachments for better understanding.
 
 ![image](https://user-images.githubusercontent.com/72601495/97450103-a4ddf180-1932-11eb-9121-b59f4bf12890.png)
 
-_Figure 5 NF50_
+_Figure 13 NF50_
 ## 3.6.	/NF60/Resizable Rows <a name="NF6"/>
 The size of the fields can be adjusted in height, which is unnecessary because line breaks are not possible.
  
 ![image](https://user-images.githubusercontent.com/72601495/97450803-67c62f00-1933-11eb-9071-42f998c19975.png)
 
-_Figure 6 NF60_
+_Figure 14 NF60_
 ## 3.7.	/NF70/Header Overview <a name="NF7"/>
 An unnecessary grey field is displayed in the Header tab. This should be removed.
 
 ![image](https://user-images.githubusercontent.com/72601495/97452349-eec7d700-1934-11eb-9220-adef4c45c89c.png)
 
-_Figure 7 NF70_
+_Figure 15 NF70_
 ## 3.8.	/NF80/Design of the Button’s <a name="NF8"/>
 In general, buttons are very difficult to recognize as such and do not have a uniform style.
  
 ![image](https://user-images.githubusercontent.com/72601495/97452448-0b640f00-1935-11eb-8938-0fa6bc727e8c.png) 
 ![image](https://user-images.githubusercontent.com/72601495/97452429-069f5b00-1935-11eb-85e2-5954cc6d3364.png)
 
-_Figure 8 NF80_
+_Figure 16 NF80_
 ## 3.9.	/NF90/Design of the Tab’s <a name="NF9"/>
 As shown in Figure 9, tabs are displayed differently and are not delimited by edges. This should be made uniform.
 
 ![image](https://user-images.githubusercontent.com/72601495/97452607-34849f80-1935-11eb-9b35-88aa0de7552b.png)
 
-_Figure 9 NF90_
+_Figure 17 NF90_
 # 4. Functional Requirements <a name="F"/>
 ## 4.1.	/F10/ Link to Manual <a name="F1"/>
 The link under help/manual must be placed on a page that can be reached.
  
 ![image](https://user-images.githubusercontent.com/72601495/97452845-73b2f080-1935-11eb-9852-1de361b872ec.png)
 
-_Figure 10 F10_
+_Figure 18 F10_
 ## 4.2.	/F20/ Add Button at Interfaces <a name="F2"/>
 The Add button, as in Figure 11 for the interface view, is not necessary. Interfaces should al-ways be added to the AML file by default.
  
 ![image](https://user-images.githubusercontent.com/72601495/97452959-92b18280-1935-11eb-99d3-397917755ed5.png)
 
-_Figure 11 F20_
+_Figure 19 F20_
 ## 4.3.	/F30/Mechanical and Hydraulic Interfaces <a name="F3"/>
 For the interfaces, not only electrical interfaces, but also the other connectors and interfaces of AutomationMLComponentStandardRCL and AutomationML-ComponentBaseICL should be available, e.g. mechanical and hydraulic interfaces.
  
 ![image](https://user-images.githubusercontent.com/72601495/97453069-ad83f700-1935-11eb-96e2-66f6c15269f6.png)
 
-_Figure 12 F30_1_
+_Figure 20 F30_1_
 
-![image](https://user-images.githubusercontent.com/72601495/97453194-cb515c00-1935-11eb-83e0-248dd8ec67cd.png)
-![image](https://user-images.githubusercontent.com/72601495/97453201-cee4e300-1935-11eb-85a7-62ba6f994519.png)
+![image](https://user-images.githubusercontent.com/72601495/97714866-fa94d400-1ac1-11eb-9a56-8aba7ee370f8.png)
+![image](https://user-images.githubusercontent.com/72601495/97714766-dafdab80-1ac1-11eb-9633-d439861f656f.png)
 
-_Figure 13 F30_2_
+_Figure 21 F30_2_
 ## 4.4.	/F40/CAEX 2.15 & CAEX 3.0 Output <a name="F4"/>
 The selection of CAEX 2.15 and CAEX 3.0 as output format should be implemented.
 ## 4.5.	/F50/Parameter Requirements <a name="F5"/>
@@ -163,19 +163,19 @@ Model
 
 ![image](https://user-images.githubusercontent.com/72601495/97453561-27b47b80-1936-11eb-898e-177d127d86fb.png)
 
-_Figure 14 F50_
+_Figure 22 F50_
 ## 4.6.	/F60/Delete Empty Fields <a name="F6"/>
 Newly added empty fields remain even though they are empty and can be collected. This should be prevented. 
 
 ![image](https://user-images.githubusercontent.com/72601495/97453641-38fd8800-1936-11eb-9825-4019033c5f43.png)
 
-_Figure 15 F60_
+_Figure 23 F60_
 ## 4.7.	/F70/Delete Button <a name="F7"/>
 The "Delete" button under Generic Data and Interfaces is currently not working. The function to remove elements should be implemented.
 
 ![image](https://user-images.githubusercontent.com/72601495/97453741-516da280-1936-11eb-9e01-a09a6ec24a39.png)
 
-_Figure 16 F70_
+_Figure 24 F70_
 # 5. Bug Fixes <a name="B"/>
 ## 5.1.	[/BUG10/Generic Information Exception](https://github.com/DekaAthlos/TINF19C-ModellingWizard/issues/5) <a name="B1"/>
 ## 5.2.	[/BUG20/Electrical Interfaces Exception](https://github.com/DekaAthlos/TINF19C-ModellingWizard/issues/6) <a name="B2"/>
