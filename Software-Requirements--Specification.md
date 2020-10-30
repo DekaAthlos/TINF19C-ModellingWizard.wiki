@@ -26,7 +26,7 @@
 * [6. Figures](#Figures)
 * [7. References](#Ref)
 # 1. Goal <a name="Goal"/>
-The Goal of this project [[1](#1)] is to improve the existing software. The software is to be tested for quality defects using your use cases, paying attention to the usability and the "Look&Feel" of the user inter-face. Based on this, a usability concept will be developed and implemented.
+The Goal of this project is to improve the existing software [[1](#1)]. The software is to be tested for quality defects using your use cases, paying attention to the usability and the "Look&Feel" of the user inter-face. Based on this, a usability concept will be developed and implemented.
 Another point is the support of additional model interfaces and the possibility to use AML interface libraries. 
 For the file extraction it should be possible to choose between the versions 2.15 and 3.0 of the CAEX output format.
 # 2. Use Cases <a name="UC"/>
