@@ -139,16 +139,8 @@ The "Delete" button under Generic Data and Interfaces is currently not working. 
 
 _Figure 16 F70_
 # 5. Bug Fixes <a name="B"/>
-## 5.1.	[[/BUG10/Generic Information Exception](https://github.com/DekaAthlos/TINF19C-ModellingWizard/issues/5)] <a name="B1"/>
-## 5.2.	/BUG20/Electrical Interfaces Exception <a name="B2"/>
-See the issue tracker at this link. [[3](#Ref)]
-## 5.3.	/BUG30/Generic Information Table Exception <a name="B3"/>
-See the issue tracker at this link. [[4](#Ref)]
+## 5.1.	[/BUG10/Generic Information Exception](https://github.com/DekaAthlos/TINF19C-ModellingWizard/issues/5) <a name="B1"/>
+## 5.2.	[/BUG20/Electrical Interfaces Exception](https://github.com/DekaAthlos/TINF19C-ModellingWizard/issues/6) <a name="B2"/>
+## 5.3.	[/BUG30/Generic Information Table Exception](https://github.com/DekaAthlos/TINF19C-ModellingWizard/issues/7) <a name="B3"/>
 # 7. References <a name="Ref"/>
 [1] https://github.com/Rajkumarpulaparthi/ModellingWizard <a name="1"/>
-
-[2] https://github.com/DekaAthlos/TINF19C-ModellingWizard/issues/5
-
-[3] https://github.com/DekaAthlos/TINF19C-ModellingWizard/issues/6
-
-[4] https://github.com/DekaAthlos/TINF19C-ModellingWizard/issues/7
