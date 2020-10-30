@@ -2,7 +2,7 @@
 * [1. Goal](#Goal)
 * [2. Use Cases](#UC)
   * [2.1 <UC.001> Use Case “Create device manually”](#UC1)
-  * [2.2 <UC.002> Use Case “Create Device by import of IODD or GSD”](#UC2)
+  * [2.2 <UC.002> Use Case “Create device by import of IODD or GSD”](#UC2)
   * [2.3 <UC.003> Use Case “Create interface or load interface from Library”](#UC3)
   * [2.4 <UC.004> Use Case “View device data and device interface data”](#UC4)
   * [2.5 <UC.005> Use Case “Reloading and editing an already generated AML device description”](#UC5)
@@ -36,8 +36,15 @@ The Goal of this project is to improve the existing software [[1](#1)]. The soft
 Another point is the support of additional model interfaces and the possibility to use AML interface libraries. 
 For the file extraction it should be possible to choose between the versions 2.15 and 3.0 of the CAEX output format.
 # 2. Use Cases <a name="UC"/>
+![image](https://user-images.githubusercontent.com/72601495/97709686-08932680-1abb-11eb-843c-918e6a4fdb15.png)
+
+_Figure 1 UC.001_
 ## 2.1.	<UC.001> Use Case “Create device manually” <a name="UC1"/>
+![image](https://user-images.githubusercontent.com/72601495/97710349-f1a10400-1abb-11eb-914d-b1f04aebd154.png)
+
 ## 2.2.	<UC.002> Use Case “Create Device by import of IODD or GSD” <a name="UC2"/>
+![image](https://user-images.githubusercontent.com/72601495/97710534-2614c000-1abc-11eb-98e0-da1907b102bb.png)
+
 ## 2.3.	<UC.003> Use Case “Create interface or load interface from Library” <a name="UC3"/>
 ## 2.4.	<UC.004> Use Case “View device data and device interface data” <a name="UC4"/>
 ## 2.5.	<UC.005> Use Case “Reloading and editing an already generated AML device description” <a name="UC5"/>
