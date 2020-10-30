@@ -23,8 +23,7 @@
   * [5.1 /BUG10/Generic Information Exception](#B1)
   * [5.2 /BUG20/Electrical Interfaces Exception](#B2)
   * [5.3 /BUG30/Generic Information Table Exception](#B3)
-* [6. Figures](#Figures)
-* [7. References](#Ref)
+* [6. References](#Ref)
 # 1. Goal <a name="Goal"/>
 The Goal of this project is to improve the existing software [[1](#1)]. The software is to be tested for quality defects using your use cases, paying attention to the usability and the "Look&Feel" of the user inter-face. Based on this, a usability concept will be developed and implemented.
 Another point is the support of additional model interfaces and the possibility to use AML interface libraries. 
@@ -140,44 +139,11 @@ The "Delete" button under Generic Data and Interfaces is currently not working. 
 
 _Figure 16 F70_
 # 5. Bug Fixes <a name="B"/>
-## 5.1.	/BUG10/Generic Information Exception <a name="B1"/>
-See the issue tracker at this link. [[2](#Ref)]
+## 5.1.	[[/BUG10/Generic Information Exception](https://github.com/DekaAthlos/TINF19C-ModellingWizard/issues/5)] <a name="B1"/>
 ## 5.2.	/BUG20/Electrical Interfaces Exception <a name="B2"/>
 See the issue tracker at this link. [[3](#Ref)]
 ## 5.3.	/BUG30/Generic Information Table Exception <a name="B3"/>
 See the issue tracker at this link. [[4](#Ref)]
-# 6. Figures <a name="Figures"/>
-Figure 1 NF10
-
-Figure 2 NF20
-
-Figure 3 NF30
-
-Figure 4 NF40
-
-Figure 5 NF50
-
-Figure 6 NF60
-
-Figure 7 NF70
-
-Figure 8 NF80
-
-Figure 9 NF90
-
-Figure 10 F10
-
-Figure 11 F20
-
-Figure 12 F30_1
-
-Figure 13 F30_2
-
-Figure 14 F50
-
-Figure 15 F60
-
-Figure 16 F70
 # 7. References <a name="Ref"/>
 [1] https://github.com/Rajkumarpulaparthi/ModellingWizard <a name="1"/>
 
