@@ -32,7 +32,7 @@
   * [5.3 /BUG30/Generic Information Table Exception](#B3)
 * [6. References](#Ref)
 # 1. Goal <a name="Goal"/>
-The Goal of this project is to improve the existing software [[1](#1)]. The software is to be tested for quality defects using your use cases, paying attention to the usability and the "Look&Feel" of the user inter-face. Based on this, a usability concept will be developed and implemented.
+The Goal of this project is to improve the existing software [[1](#1)]. The software is to be tested for quality defects applaying the typical usecases, paying attention to the usability and the "Look&Feel" of the user inter-face. Based on this, a usability concept will be developed and implemented.
 Another point is the support of additional model interfaces and the possibility to use AML interface libraries. 
 For the file extraction it should be possible to choose between the versions 2.15 and 3.0 of the CAEX output format.
 # 2. Use Cases <a name="UC"/>
@@ -42,14 +42,31 @@ _Figure 1 UC.001_
 ## 2.1.	<UC.001> Use Case “Create device manually” <a name="UC1"/>
 ![image](https://user-images.githubusercontent.com/72601495/97710349-f1a10400-1abb-11eb-914d-b1f04aebd154.png)
 
+_Figure 2 UC.001_
 ## 2.2.	<UC.002> Use Case “Create Device by import of IODD or GSD” <a name="UC2"/>
 ![image](https://user-images.githubusercontent.com/72601495/97710534-2614c000-1abc-11eb-98e0-da1907b102bb.png)
 
+_Figure 3 UC.002_
 ## 2.3.	<UC.003> Use Case “Create interface or load interface from Library” <a name="UC3"/>
+![image](https://user-images.githubusercontent.com/72601495/97713104-ad176780-1abf-11eb-975d-500360e93933.png)
+
+_Figure 4 UC.003_
 ## 2.4.	<UC.004> Use Case “View device data and device interface data” <a name="UC4"/>
+![image](https://user-images.githubusercontent.com/72601495/97713177-c7514580-1abf-11eb-92a1-2c68eb383215.png)
+
+_Figure 5 UC.004_
 ## 2.5.	<UC.005> Use Case “Reloading and editing an already generated AML device description” <a name="UC5"/>
+![image](https://user-images.githubusercontent.com/72601495/97713272-e8b23180-1abf-11eb-85e5-73272d925193.png)
+
+_Figure 6 UC.005_
 ## 2.6.	<UC.006> Use Case “Add Attachments for the Device” <a name="UC6"/>
+![image](https://user-images.githubusercontent.com/72601495/97713388-0c757780-1ac0-11eb-9d2a-34cfc667d770.png)
+
+_Figure 7 UC.006_
 ## 2.7.	<UC.007> Use Case “Format output as CAEX version 2.15 and 3.0” <a name="UC7"/>
+![image](https://user-images.githubusercontent.com/72601495/97713443-257e2880-1ac0-11eb-80f4-e104c35fe132.png)
+
+_Figure 8 UC.007_
 # 3. Non-functional Requirements <a name="NF"/>
 ## 3.1.	/NF10/ Overview <a name="NF1"/>
 The entire space should be used to display the work area more clearly.
