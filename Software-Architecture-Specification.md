@@ -1,6 +1,3 @@
-# **System Architecture
- Specification**
-
 ## **Contents**
 
 
