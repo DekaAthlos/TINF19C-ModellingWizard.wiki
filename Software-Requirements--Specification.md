@@ -1,13 +1,13 @@
 #### Table of Contents
 * [1. Goal](#Goal)
 * [2. Use Cases](#UC)
-  * [2.1 <UC.001> Use Case “Create device manually”](#UC1)
-  * [2.2 <UC.002> Use Case “Create device by import of IODD or GSD”](#UC2)
-  * [2.3 <UC.003> Use Case “Create interface or load interface from Library”](#UC3)
-  * [2.4 <UC.004> Use Case “View device data and device interface data”](#UC4)
-  * [2.5 <UC.005> Use Case “Reloading and editing an already generated AML device description”](#UC5)
-  * [2.6 <UC.006> Use Case “Add Attachments for the Device”](#UC6)
-  * [2.7 <UC.007> Use Case “Format output as CAEX version 2.15 and 3.0”](#UC7)
+  * [2.1 <UC.001> “Create device manually”](#UC1)
+  * [2.2 <UC.002> “Create device by import of IODD or GSD”](#UC2)
+  * [2.3 <UC.003> “Create interface or load interface from Library”](#UC3)
+  * [2.4 <UC.004> “View device data and device interface data”](#UC4)
+  * [2.5 <UC.005> “Reloading and editing an AML device description”](#UC5)
+  * [2.6 <UC.006> “Add Attachments for the Device”](#UC6)
+  * [2.7 <UC.007> “Format output as CAEX version 2.15 and 3.0”](#UC7)
 * [3. Non-functional Requirements](#NF)
   * [3.1 /NF10/ Overview](#NF1)
   * [3.2 /NF20/ Load Attributes](#NF2)
@@ -18,14 +18,16 @@
   * [3.7 /NF70/Header Overview](#NF7)
   * [3.8 /NF80/Design of the Button’s](#NF8)
   * [3.9 /NF90/Design of the Tab’s](#NF9)
+  * [3.10 /NF100/ Testability of AML device](#NF10)
 * [4. Functional Requirements](#F)
   * [4.1 /F10/ Link to Manual](#F1)
   * [4.2 /F20/ Add Button at Interfaces](#F2)
   * [4.3 /F30/Mechanical and Hydraulic Interfaces](#F3)
-  * [4.4 /F40/CAEX 2.15 & CAEX 3.0 Output](#F4)
-  * [4.5 /F50/Parameter Requirements](#F5)
-  * [4.6 /F60/Delete Empty Fields](#F6)
-  * [4.7 /F70/Delete Button](#F7)
+  * [4.4 /F40/CAEX 2.15 Output](#F4)
+  * [4.5 /F50/CAEX 3.0 Output](#F5)
+  * [4.6 /F60/Parameter Requirements](#F6)
+  * [4.7 /F70/Delete Empty Fields](#F7)
+  * [4.8 /F80/Delete Button](#F8)
 * [5. Bug Fixes](#B)
   * [5.1 /BUG10/Generic Information Exception](#B1)
   * [5.2 /BUG20/Electrical Interfaces Exception](#B2)
@@ -39,31 +41,31 @@ For the file extraction it should be possible to choose between the versions 2.1
 ![image](https://user-images.githubusercontent.com/72601495/97709686-08932680-1abb-11eb-843c-918e6a4fdb15.png)
 
 _Figure 1 UC.001_
-## 2.1.	<UC.001> Use Case “Create device manually” <a name="UC1"/>
+## 2.1.	<UC.001> “Create device manually” <a name="UC1"/>
 ![image](https://user-images.githubusercontent.com/72601495/97710349-f1a10400-1abb-11eb-914d-b1f04aebd154.png)
 
 _Figure 2 UC.001_
-## 2.2.	<UC.002> Use Case “Create Device by import of IODD or GSD” <a name="UC2"/>
+## 2.2.	<UC.002> “Create Device by import of IODD or GSD” <a name="UC2"/>
 ![image](https://user-images.githubusercontent.com/72601495/97710534-2614c000-1abc-11eb-98e0-da1907b102bb.png)
 
 _Figure 3 UC.002_
-## 2.3.	<UC.003> Use Case “Create interface or load interface from Library” <a name="UC3"/>
+## 2.3.	<UC.003> “Create interface or load interface from Library” <a name="UC3"/>
 ![image](https://user-images.githubusercontent.com/72601495/97713104-ad176780-1abf-11eb-975d-500360e93933.png)
 
 _Figure 4 UC.003_
-## 2.4.	<UC.004> Use Case “View device data and device interface data” <a name="UC4"/>
+## 2.4.	<UC.004> “View device data and device interface data” <a name="UC4"/>
 ![image](https://user-images.githubusercontent.com/72601495/97713177-c7514580-1abf-11eb-92a1-2c68eb383215.png)
 
 _Figure 5 UC.004_
-## 2.5.	<UC.005> Use Case “Reloading and editing an already generated AML device description” <a name="UC5"/>
+## 2.5.	<UC.005> “Reloading and editing an AML device description” <a name="UC5"/>
 ![image](https://user-images.githubusercontent.com/72601495/97713272-e8b23180-1abf-11eb-85e5-73272d925193.png)
 
 _Figure 6 UC.005_
-## 2.6.	<UC.006> Use Case “Add Attachments for the Device” <a name="UC6"/>
+## 2.6.	<UC.006> “Add Attachments for the Device” <a name="UC6"/>
 ![image](https://user-images.githubusercontent.com/72601495/97713388-0c757780-1ac0-11eb-9d2a-34cfc667d770.png)
 
 _Figure 7 UC.006_
-## 2.7.	<UC.007> Use Case “Format output as CAEX version 2.15 and 3.0” <a name="UC7"/>
+## 2.7.	<UC.007> “Format output as CAEX version 2.15 or 3.0” <a name="UC7"/>
 ![image](https://user-images.githubusercontent.com/72601495/97713443-257e2880-1ac0-11eb-80f4-e104c35fe132.png)
 
 _Figure 8 UC.007_
@@ -126,6 +128,9 @@ As shown in Figure 9, tabs are displayed differently and are not delimited by ed
 
 ![image](https://user-images.githubusercontent.com/72601495/97452607-34849f80-1935-11eb-9b35-88aa0de7552b.png)
 
+## 3.10. /NF100/ Testability of AML device <a name="NF100"/>
+A created AML device should be validated by the AML Component Checker.
+
 _Figure 17 NF90_
 # 4. Functional Requirements <a name="F"/>
 ## 4.1.	/F10/ Link to Manual <a name="F1"/>
@@ -151,9 +156,13 @@ _Figure 20 F30_1_
 ![image](https://user-images.githubusercontent.com/72601495/97714766-dafdab80-1ac1-11eb-9633-d439861f656f.png)
 
 _Figure 21 F30_2_
-## 4.4.	/F40/CAEX 2.15 & CAEX 3.0 Output <a name="F4"/>
-The selection of CAEX 2.15 and CAEX 3.0 as output format should be implemented.
-## 4.5.	/F50/Parameter Requirements <a name="F5"/>
+## 4.4.	/F40/CAEX 2.15 Output <a name="F4"/>
+The selection of CAEX 2.15 output format should be implemented.
+
+## 4.5. /F50/CAEX 3.0 Output <a name="F5"/>
+The selection of CAEX 3.0 as output format should be implemented.
+
+## 4.6.	/F60/Parameter Requirements <a name="F6"/>
 As shown in Figure 14, other mandatory attributes should be highlighted in red. These are those required by the minimum rules for AML-DDs.
 
 The following attributes are mandatory: 
@@ -164,13 +173,13 @@ Model
 ![image](https://user-images.githubusercontent.com/72601495/97453561-27b47b80-1936-11eb-898e-177d127d86fb.png)
 
 _Figure 22 F50_
-## 4.6.	/F60/Delete Empty Fields <a name="F6"/>
+## 4.7.	/F70/Delete Empty Fields <a name="F7"/>
 Newly added empty fields remain even though they are empty and can be collected. This should be prevented. 
 
 ![image](https://user-images.githubusercontent.com/72601495/97453641-38fd8800-1936-11eb-9825-4019033c5f43.png)
 
 _Figure 23 F60_
-## 4.7.	/F70/Delete Button <a name="F7"/>
+## 4.8.	/F80/Delete Button <a name="F8"/>
 The "Delete" button under Generic Data and Interfaces is currently not working. The function to remove elements should be implemented.
 
 ![image](https://user-images.githubusercontent.com/72601495/97453741-516da280-1936-11eb-9e01-a09a6ec24a39.png)
