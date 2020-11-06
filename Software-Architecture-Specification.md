@@ -172,6 +172,7 @@ This module has the task to improve the GUI to achieve a good usability. Further
 
 | **External Data:** |
 - No external data required |
+
 | **Storage location:** |
 |
 
@@ -179,23 +180,23 @@ This module has the task to improve the GUI to achieve a good usability. Further
 
 This module is about the functional extensions for file formats, for the CAEX formats files of version 2.15 and 3.0 should be possible.
 
-| _ **MOD.002** _ | _Controller functionalities_ |
+| **MOD.002** | Controller functionalities |
 | --- | --- |
-| _ **System requirements covered:** _ | _/F40/_ |
-| _ **Service:** _ |
-- _Handle input and output file format_
-- _Allow CAEX 2.15 &amp; CAEX 3.0 as file format_
-- _Handle file validation_
- |
-| _ **Interfaces:** _ |
-- _User input (the input file)_
-- _Controller interface to save and open files_
- |
-| _ **External Data:** _ |
-- _CAEX format rules_
- |
-| _ **Storage location:** _ |
- |
+| **System requirements covered:** | /F40/ |
+
+|  **Service:** |
+- Handle input and output file format
+- Allow CAEX 2.1 & CAEX 3.0 as file format
+- Handle file validation|
+
+| **Interfaces:** |
+- User input (the input file)
+- Controller interface to save and open files |
+
+| **External Data:** |
+- CAEX format rules|
+
+| **Storage location:** ||
 
 
 # 6. Technical Concepts
