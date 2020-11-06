@@ -203,7 +203,7 @@ To get an overview of the tests, the system test plan provides further informati
 The program is only distributed on GitHub and GitHub is the only possible source.
 
 
-# 8. References
+# 7. References
 
 | [1] | „Wikipedia,&quot; 4 November 2020. [Online]. Available: https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller. |
 | --- | --- |
