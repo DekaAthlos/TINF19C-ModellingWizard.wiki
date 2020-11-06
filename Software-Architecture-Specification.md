@@ -153,11 +153,11 @@ The system design specifies the architecture model. In special the AMLX package,
 
 # 5. Subsystem specification
 
-## 5.1 \&lt;MOD.001\&gt;: Graphical User Interface (GUI)
+## 5.1 MOD.001: Graphical User Interface (GUI)
 
 This module has the task to improve the GUI to achieve a good usability. Furthermore, the module deals with bug fixing, because bugs are caused by errors in the GUI and therefore must be prevented there as well.
 
-| _ **\&lt;MOD.001\&gt;** _ | _Graphical User Interface_ |
+| _ **MOD.001** _ | _Graphical User Interface_ |
 | --- | --- |
 | _ **System requirements covered:** _ | _/__NF10/, /NF20/, /NF30/, /NF40/, /NF50/, /NF60/, /NF70/, /NF80/, /NF90/, /F20/, /F50/, /F60/, /F70/, /BUG10/, /BUG20/, /BUG30/_ |
 | _ **Service:** _ |
@@ -176,11 +176,11 @@ This module has the task to improve the GUI to achieve a good usability. Further
 | _ **Storage location:** _ |
  |
 
-## 5.2 \&lt;MOD.002\&gt;: Controller functionalities
+## 5.2 MOD.002: Controller functionalities
 
 This module is about the functional extensions for file formats, for the CAEX formats files of version 2.15 and 3.0 should be possible.
 
-| _ **\&lt;MOD.002\&gt;** _ | _Controller functionalities_ |
+| _ **MOD.002** _ | _Controller functionalities_ |
 | --- | --- |
 | _ **System requirements covered:** _ | _/F40/_ |
 | _ **Service:** _ |
