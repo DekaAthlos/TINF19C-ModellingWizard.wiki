@@ -157,15 +157,14 @@ The system design specifies the architecture model. In special the AMLX package,
 
 This module has the task to improve the GUI to achieve a good usability. Furthermore, the module deals with bug fixing, because bugs are caused by errors in the GUI and therefore must be prevented there as well.
 
-| _ **MOD.001** _ | _Graphical User Interface_ |
+| **MOD.001** | _Graphical User Interface_ |
 | --- | --- |
-| _ **System requirements covered:** _ | _/__NF10/, /NF20/, /NF30/, /NF40/, /NF50/, /NF60/, /NF70/, /NF80/, /NF90/, /F20/, /F50/, /F60/, /F70/, /BUG10/, /BUG20/, /BUG30/_ |
-| _ **Service:** _ |
+| **System requirements covered:** | /NF10/, /NF20/, /NF30/, /NF40/, /NF50/, /NF60/, /NF70/, /NF80/, /NF90/, /F20/, /F50/, /F60/, /F70/, /BUG10/, /BUG20/, /BUG30/ |
+| **Service:** |
 - _Improve and customize the GUI_
 - _Remove bugs and handle errors_
 - _Add functionalities to the GUI_
-- _Delete unused and useless &amp; confusing functionalities_
- |
+- _Delete unused and useless &amp; confusing functionalities |
 | _ **Interfaces:** _ |
 - _Controller – GUI interface_
 - _User actions (the possible actions from users that can cause errors)_
