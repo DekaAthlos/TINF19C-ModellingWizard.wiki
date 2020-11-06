@@ -123,20 +123,16 @@ Figure 2 – MVC Architecture [1]
 
 The criteria for good usability are:
 
-- **Color scheme** :
-
+**Color scheme** :
 A good coloration can be created by an attractive choice of colors and their coordinated contrasts.
 
-- **Design:**
-
+**Design:**
 When designing the plugin, an appealing arrangement is important. It should be clearly recognizable which function is behind which visual elements and how the user can navigate through the plugin.
 
-- **Intuitiveness:**
-
+**Intuitiveness:**
 Intuitiveness is a key component of good usability which means that the user understands the plugin without a long training period.
 
-- **Recognition value:**
-
+**Recognition value:**
 This means that similar functions should be realized with the same sequences. This makes it easier for the user to find his way around the functions and increases user friendliness.
 
 Based on the criteria just defined, the graphical interface is adapted and optimized. Functionality is very important but should not negatively influence the usability. Nevertheless, compromises must be made in terms of feasibility.
