@@ -13,9 +13,9 @@
 
    [2.3 Quality Goals]
 
-    [2.3.1 Usability]
+   [2.3.1 Usability]
 
-    [2.3.2 Bug fixing]
+   [2.3.2 Bug fixing]
 
 **[3] Architectural Concept**
 
