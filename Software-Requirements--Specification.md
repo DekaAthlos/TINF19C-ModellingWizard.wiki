@@ -180,5 +180,5 @@ _Figure 24 F70_
 ## 5.1.	[/BUG10/Generic Information Exception](https://github.com/DekaAthlos/TINF19C-ModellingWizard/issues/5) <a name="B1"/>
 ## 5.2.	[/BUG20/Electrical Interfaces Exception](https://github.com/DekaAthlos/TINF19C-ModellingWizard/issues/6) <a name="B2"/>
 ## 5.3.	[/BUG30/Generic Information Table Exception](https://github.com/DekaAthlos/TINF19C-ModellingWizard/issues/7) <a name="B3"/>
-# 7. References <a name="Ref"/>
+# 6. References <a name="Ref"/>
 [1] https://github.com/Rajkumarpulaparthi/ModellingWizard <a name="1"/>
