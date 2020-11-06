@@ -133,13 +133,12 @@ Usability is the key aspect in the whole project. For this purpose, a GUI was cr
 
 Functions that are already implemented should be fixed, that the plugin works without any errors or bugs, which are not intended.Another milestone to keep the quality high is the fixing of bugs that cause unwanted behavior or even fatal errors.
 
-3.
-# Architectural Concept
+
+# 3. Architectural Concept
 
 The Plugin is based on the work of a student team and a master student of the company Balluff, which already programmed the basic functionalities. Main part of the architecture is the GUI and the controller. The GUI displays all functionalities and the controller contains the logic.
 
-  3.1
-## Architectural Model
+## 3.1 Architectural Model
 
 ![](RackMultipart20201106-4-zv02k5_html_99667f8cd1924828.png)Almost all the logic is contained in the controller, which thus forms the center of the entire system architecture and contains the functionalities. There is basically only one layer that is accessible to the user, the GUI.
 
@@ -153,8 +152,7 @@ The plugin was designed and developed in a Model-View-Control (MVC) architecture
 
 Figure 2 – MVC Architecture [1]
 
-  3.2
-## Usability concept
+## 3.2 Usability concept
 
 The criteria for good usability are:
 
@@ -176,8 +174,7 @@ This means that similar functions should be realized with the same sequences. Th
 
 Based on the criteria just defined, the graphical interface is adapted and optimized. Functionality is very important but should not negatively influence the usability. Nevertheless, compromises must be made in terms of feasibility.
 
-4.
-# System design
+# 4. System design
 
 ![](RackMultipart20201106-4-zv02k5_html_e31cc7af25346473.png)
 
@@ -185,11 +182,9 @@ _Figure 4 - System Design_
 
 The system design specifies the architecture model. In special the AMLX package, IODD and GSD conversion interfaces. The system design also describes the types which can be loaded and saved as AMLX package.
 
-5.
-# Subsystem specification
+# 5. Subsystem specification
 
-  5.1
-## \&lt;MOD.001\&gt;: Graphical User Interface (GUI)
+## 5.1 \&lt;MOD.001\&gt;: Graphical User Interface (GUI)
 
 This module has the task to improve the GUI to achieve a good usability. Furthermore, the module deals with bug fixing, because bugs are caused by errors in the GUI and therefore must be prevented there as well.
 
@@ -212,8 +207,7 @@ This module has the task to improve the GUI to achieve a good usability. Further
 | _ **Storage location:** _ |
  |
 
-  5.2
-## \&lt;MOD.002\&gt;: Controller functionalities
+## 5.2 \&lt;MOD.002\&gt;: Controller functionalities
 
 This module is about the functional extensions for file formats, for the CAEX formats files of version 2.15 and 3.0 should be possible.
 
@@ -235,61 +229,51 @@ This module is about the functional extensions for file formats, for the CAEX fo
 | _ **Storage location:** _ |
  |
 
-6.
-# Technical Concepts
 
-  6.1
-## Persistence
+# 6.0 Technical Concepts
+
+## 6.1 Persistence
 
 Persistence is given by the package format. AMLX packages can be created and edited by the plugin. This format is also used in AutomationML and therefore it is possible to open the AMLX packages and use them in the editor.
 
-  6.2
-## User Interface
+## 6.2 User Interface
 
 The graphical user interface (GUI) is the interface between user and program logic. The GUI allows the user to add new devices to the AutomationML Editor using the Modelling Wizard plugin.
 
-  6.3
-## Ergonomics
+## 6.3 Ergonomics
 
 It is important for an ergonomic GUI to be intuitive. There are simple rules to follow to make the user experience as good and appealing as possible. This includes making sure that the design is appealing and that it is created in such a way that the user intuitively understands how to use it.
 
-  6.4
-## Communication with other IT-Systems
+## 6.4 Communication with other IT-Systems
 
 In the plugin there are use cases, for which external converter systems are integrated. These include the IODD converter and the GSD converter for AutomationML. With the converters IODD and GSD files can be converted into AML files to realize the functions of the plugin.
 
-  6.5
-## Deployment
+## 6.5 Deployment
 
 It is not a stand-alone software that can be used without AutomationML. The plugin must be installed in the AutomationML editor using the plugin manager of AutomationML to install the .dll file.
 
-  6.6
-## Data Validation
+## 6.6 Data Validation
 
 The data check takes place in the background by the controller. This includes incorrect entries and missing information, which must be specified as mandatory information.
 
-  6.7
-## Exception Handling
+## 6.7 Exception Handling
 
 The exception handling must be done to prevent errors caused by the user while using the GUI. Therefore &quot;try-catch&quot; blocks are used to prevent unwanted behavior of the program.
 
-  6.8
-## Internationalization
+## 6.8 Internationalization
 
 Since the language for the plugin and the user manual is English, the tool can be used internationally. But it is not possible to change the language individually, therefore English is obligatory.
 
-  6.9
-## Testability
+## 6.9 Testability
 
 To get an overview of the tests, the system test plan provides further information and the system test report contains their results.
 
-  6.10
-## Availability
+## 6.10 Availability
 
 The program is only distributed on GitHub and GitHub is the only possible source.
 
-7.
-# Figures
+
+# 7. Figures
 
 [Figure 1 - Architecture Model 5](#_Toc55376101)
 
@@ -299,8 +283,8 @@ The program is only distributed on GitHub and GitHub is the only possible source
 
 [Figure 4 - System Design 8](#_Toc55376104)
 
-8.
-# References
+
+# 8. References
 
 | [1] | „Wikipedia,&quot; 4 November 2020. [Online]. Available: https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller. |
 | --- | --- |
