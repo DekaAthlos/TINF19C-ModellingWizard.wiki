@@ -145,9 +145,8 @@ Based on the criteria just defined, the graphical interface is adapted and optim
 
 # 4. System design
 
-![](RackMultipart20201106-4-zv02k5_html_e31cc7af25346473.png)
-
-_Figure 4 - System Design_
+![grafik](https://user-images.githubusercontent.com/72601083/98342081-31ae3c80-2010-11eb-85fa-bf48e3fa7872.png)
+_Figure 3 - System Design_
 
 The system design specifies the architecture model. In special the AMLX package, IODD and GSD conversion interfaces. The system design also describes the types which can be loaded and saved as AMLX package.
 
