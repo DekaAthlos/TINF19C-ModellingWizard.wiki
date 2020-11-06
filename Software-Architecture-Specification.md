@@ -156,45 +156,14 @@ The system design specifies the architecture model. In special the AMLX package,
 
 This module has the task to improve the GUI to achieve a good usability. Furthermore, the module deals with bug fixing, because bugs are caused by errors in the GUI and therefore must be prevented there as well.
 
-| **MOD.001** | Graphical User Interface |
-| --- | --- |
-| **System requirements covered:** | /NF10/, /NF20/, /NF30/, /NF40/, /NF50/, /NF60/, /NF70/, /NF80/, /NF90/, /F20/, /F50/, /F60/, /F70/, /BUG10/, /BUG20/, /BUG30/ |
-| **Service:** | - Improve and customize the GUI
- - Remove bugs and handle errors
- - Add functionalities to the GUI
- - Delete unused and useless & confusing functionalities |
+![grafik](https://user-images.githubusercontent.com/72601083/98342197-5a363680-2010-11eb-8da9-a340bb37b630.png)
 
-| **Interfaces:** |
-- Controller – GUI interface
-- User actions (the possible actions from users that can cause errors)|
-
-| **External Data:** |
-- No external data required |
-
-| **Storage location:** |
-|
 
 ## 5.2 MOD.002: Controller functionalities
 
 This module is about the functional extensions for file formats, for the CAEX formats files of version 2.15 and 3.0 should be possible.
 
-| **MOD.002** | Controller functionalities |
-| --- | --- |
-| **System requirements covered:** | /F40/ |
-
-|  **Service:** |
-- Handle input and output file format
-- Allow CAEX 2.1 & CAEX 3.0 as file format
-- Handle file validation|
-
-| **Interfaces:** |
-- User input (the input file)
-- Controller interface to save and open files |
-
-| **External Data:** |
-- CAEX format rules|
-
-| **Storage location:** ||
+![grafik](https://user-images.githubusercontent.com/72601083/98342245-6f12ca00-2010-11eb-9ff8-a2d5e1d3b45b.png)
 
 
 # 6. Technical Concepts
