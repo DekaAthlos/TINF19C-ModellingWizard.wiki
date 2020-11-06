@@ -59,7 +59,7 @@
 # 1. Introduction
 
 The goal of this project is to further develop and improve a plugin for the AutomationML editor. Main part is the improvement of the graphical user interface. To achieve this, the usability is one of the main components. Furthermore, the existing bugs should be handled.
- The goal is to be able to create, save and edit files in the CAX 2.15 and 3.0 standard.
+ The goal is to be able to create and save files of the CAX 2.15 or3.0 standard.
 
 ## 1.1 Glossar
 
