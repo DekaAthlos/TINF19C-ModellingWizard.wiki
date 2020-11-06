@@ -183,21 +183,21 @@ This module is about the functional extensions for file formats, for the CAEX fo
 | **MOD.002** | Controller functionalities |
 | --- | --- |
 | **System requirements covered:** | /F40/ |
-
+| --- | --- |
 |  **Service:** |
 - Handle input and output file format
 - Allow CAEX 2.1 & CAEX 3.0 as file format
 - Handle file validation|
-
+| --- | --- |
 | **Interfaces:** |
 - User input (the input file)
 - Controller interface to save and open files |
-
+| --- | --- |
 | **External Data:** |
 - CAEX format rules|
-
+| --- | --- |
 | **Storage location:** ||
-
+| --- | --- |
 
 # 6. Technical Concepts
 
