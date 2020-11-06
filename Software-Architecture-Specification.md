@@ -160,7 +160,10 @@ This module has the task to improve the GUI to achieve a good usability. Further
 | **MOD.001** | Graphical User Interface |
 | --- | --- |
 | **System requirements covered:** | /NF10/, /NF20/, /NF30/, /NF40/, /NF50/, /NF60/, /NF70/, /NF80/, /NF90/, /F20/, /F50/, /F60/, /F70/, /BUG10/, /BUG20/, /BUG30/ |
-| **Service:** | - Improve and customize the GUI\ - Remove bugs and handle errors\ - Add functionalities to the GUI\ - Delete unused and useless & confusing functionalities |
+| **Service:** | - Improve and customize the GUI
+ - Remove bugs and handle errors
+ - Add functionalities to the GUI
+ - Delete unused and useless & confusing functionalities |
 
 | **Interfaces:** |
 - Controller – GUI interface
