@@ -108,33 +108,28 @@ The goal of this project is to further develop and improve a plugin for the Auto
 
 **CAX** Standard of AML files
 
-2.
-# System Overview
 
-  2.1
-## System Environment
+# 2. System Overview
+  
+## 2.1 System Environment
 
 The way to access and work with the plugin is via the AutomationML editor. There you can install the plugin and use the graphical interface. In the plugin you can create and edit AMLX packagesto use them in the AutomationML editor.
 
 Among others the IODD and GSD converter are used as neighboring systems.
-
-  2.2
-## Software Environment
+  
+## 2.2 Software Environment
 
 That the plugin works you need at least version 4.5 of the .Net framework, because it was developed in C# using the .net framework. This version of the framework is available from Windows Vista or later. Furthermore, the plugin is only available in the AutomationML editor and is not a standalone software.
 
-  2.3
-## Quality Goals
+## 2.3 Quality Goals
 
 In order to achieve the quality goals, different criteria are considered. These include:
-
-    2.3.1
-### Usability
+    
+### 2.3.1 Usability
 
 Usability is the key aspect in the whole project. For this purpose, a GUI was created to enable the user to use it as easy as possible. Intuitive control is very important, but also an attractive design is necessary to create the highest possible user experience.High user experience is essential for a plugin to be successful in simplifying work steps. **(further information in the usability concept)**
 
-    2.3.2
-### Bug fixing
+### 2.3.2 Bug fixing
 
 Functions that are already implemented should be fixed, that the plugin works without any errors or bugs, which are not intended.Another milestone to keep the quality high is the fixing of bugs that cause unwanted behavior or even fatal errors.
 
