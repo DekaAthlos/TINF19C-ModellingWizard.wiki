@@ -1,59 +1,59 @@
 ## **Contents**
 
 
-**[1.] Introduction**
+**[1] Introduction**
 
-[1.1.Glossar]
+   [1.1 Glossar]
 
-**[2.] System Overview**
+**[2] System Overview**
 
-[2.1.System Environment]
+   [2.1 System Environment]
 
-[2.2.Software Environment]
+   [2.2 Software Environment]
 
-[2.3.Quality Goals]
+   [2.3 Quality Goals]
 
-[2.3.1.Usability]
+     [2.3.1 Usability]
 
-[2.3.2.Bug fixing]
+     [2.3.2 Bug fixing]
 
-**[3.] Architectural Concept**
+**[3] Architectural Concept**
 
-[3.1.Architectural Model]
+   [3.1 Architectural Model]
 
-[3.2.Usability concept]
+   [3.2 Usability concept]
 
-**[4.] System design**
+**[4] System design**
 
-**[5.] Subsystem specification**
+**[5] Subsystem specification**
 
-[5.1. MOD.001: Graphical User Interface (GUI)]
+   [5.1 MOD.001: Graphical User Interface (GUI)]
 
-[5.2. MOD.002: Controller functionalities]
+   [5.2 MOD.002: Controller functionalities]
 
-**[6.] Technical Concepts**
+**[6] Technical Concepts**
 
-[6.1.Persistence]
+   [6.1 Persistence]
 
-[6.2.User Interface]
+   [6.2 User Interface]
 
-[6.3.Ergonomics]
+   [6.3 Ergonomics]
 
-[6.4.Communication with other IT-Systems]
+   [6.4 Communication with other IT-Systems]
 
-[6.5.Deployment]
+   [6.5 Deployment]
 
-[6.6.Data Validation]
+   [6.6 Data Validation]
 
-[6.7.Exception Handling]
+   [6.7 Exception Handling]
 
-[6.8.Internationalization]
+   [6.8 Internationalization]
 
-[6.9.Testability]
+   [6.9 Testability]
 
-[6.10.Availability]
+   [6.10 Availability]
 
-**[7.] References**
+**[7] References**
 
  
 # 1. Introduction
