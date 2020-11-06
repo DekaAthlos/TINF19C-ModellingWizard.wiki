@@ -109,8 +109,9 @@ The Plugin is based on the work of a student team and a master student of the co
 
 ## 3.1 Architectural Model
 
-![](RackMultipart20201106-4-zv02k5_html_99667f8cd1924828.png)Almost all the logic is contained in the controller, which thus forms the center of the entire system architecture and contains the functionalities. There is basically only one layer that is accessible to the user, the GUI.
+Almost all the logic is contained in the controller, which thus forms the center of the entire system architecture and contains the functionalities. There is basically only one layer that is accessible to the user, the GUI.
 
+![grafik](https://user-images.githubusercontent.com/72601083/98341898-e300a280-200f-11eb-88fb-8bb6889e4a14.png)
 _Figure 1 - Architecture Model_
 
 As shown in figure 1, the controller is the main control unit. It is responsible for the communication with the GUI and the external systems added for conversions. This interface is the core of the whole plugin and is responsible for functionalities, but also the integration of additional functions like saving or loading AMLX packages. More details in the explanation of the Model-View-Control (MVC) architecture principle.
