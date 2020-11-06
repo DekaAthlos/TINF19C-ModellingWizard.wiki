@@ -88,14 +88,12 @@ _70178 Stuttgart_
 
 **[8.](#_Toc55385838)****References 12**
 
-1.
-# Introduction
+1.# Introduction
 
 The goal of this project is to further develop and improve a plugin for the AutomationML editor. Main part is the improvement of the graphical user interface. To achieve this, the usability is one of the main components. Furthermore, the existing bugs should be handled.
  The goal is to be able to create, save and edit files in the CAX 2.15 and 3.0 standard.
 
-  1.
-## Glossar
+  1.1 ## Glossar
 
 **.NET** The .NET Framework is a software development and runtime environment developed by Microsoft for Microsoft Windows.
 
@@ -109,8 +107,7 @@ The goal of this project is to further develop and improve a plugin for the Auto
 
 **CAX** Standard of AML files
 
-1.
-# System Overview
+2.# System Overview
 
   1.
 ## System Environment
