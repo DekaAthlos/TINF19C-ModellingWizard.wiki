@@ -1,34 +1,6 @@
 # **System Architecture
  Specification**
 
-_## **(Architekturspezifikation)**_
-
-(TINF19C, SWE I Praxisprojekt 2020/2021)
-
-_Project: Modelling Wizard_
-
-_Customer: Rentschler &amp; Holder_
-
-_Rotebühlplatz 41_
-
-_70178 Stuttgart_
-
-_Supplier:_ by Simon Jess -Team 2
-(Simon Jess, Timo Zaoral, Stefan Banov, Tobias Roth, Phillip Tran)
-
-_Rotebühlplatz 41_
-
-_70178 Stuttgart_
-
-| **Version** | **Date** | **Author** | **Comment** |
-| --- | --- | --- | --- |
-| 0.1 | 07.09.2020 | Simon Jess | Created |
-| 0.2 | 26.10.2020 | Simon Jess | Introduction and system overview |
-| 0.3 | 04.10.2020 | Simon Jess | Architectural concept |
-| 0.4 | 05.10.2020 | Simon Jess | System design, subsystem specification and technical concepts |
-| 1.0 | 12.11.2020 | Team 2 | Completion and formalization |
-
-
 ## **Contents**
 
 
