@@ -1,4 +1,4 @@
-1.	Introduction
+1. Introduction
 
 The goal of this project is to further develop and improve a plugin for the AutomationML editor. Main part is the improvement of the graphical user interface. To achieve this, the usability is one of the main components. Furthermore, the existing bugs should be handled.
 The goal is to be able to create, save and edit files in the CAX 2.15 and 3.0 standard.
@@ -15,7 +15,7 @@ AML	Automation mark-up language is an open standard data format for storing and 
 AMLX 	AML Package to store also not AML files in one package
 CAX	Standard of AML files
 
-2.	System Overview
+2. System Overview
 2.1.	System Environment
 The way to access and work with the plugin is via the AutomationML editor. There you can install the plugin and use the graphical interface. In the plugin you can create and edit AMLX packages to use them in the AutomationML editor.
 Among others the IODD and GSD converter are used as neighboring systems.
@@ -28,7 +28,7 @@ Usability is the key aspect in the whole project. For this purpose, a GUI was cr
 2.3.2.	Bug fixing
 Functions that are already implemented should be fixed, that the plugin works with-out any errors or bugs, which are not intended. Another milestone to keep the quali-ty high is the fixing of bugs that cause unwanted behavior or even fatal errors.
 
-3.	Architectural Concept
+3. Architectural Concept
 The Plugin is based on the work of a student team and a master student of the company Balluff, which already programmed the basic functionalities. Main part of the architecture is the GUI and the controller. The GUI displays all functionalities and the controller contains the logic.
 3.1.	Architectural Model
 Almost all the logic is contained in the controller, which thus forms the center of the entire system architecture and contains the functionalities. There is basically only one layer that is accessible to the user, the GUI.
@@ -52,13 +52,14 @@ Intuitiveness is a key component of good usability which means that the user und
 	Recognition value:
 This means that similar functions should be realized with the same sequences. This makes it easier for the user to find his way around the functions and increases user friendliness.
 Based on the criteria just defined, the graphical interface is adapted and optimized.  Func-tionality is very important but should not negatively influence the usability. Nevertheless, compromises must be made in terms of feasibility.
-4.	System design
+
+4. System design
  
 Figure 4 - System Design
 The system design specifies the architecture model. In special the AMLX package, IODD and GSD conversion interfaces. The system design also describes the types which can be loaded and saved as AMLX package. 
 
 
-5.	Subsystem specification
+5. Subsystem specification
 5.1.	<MOD.001>: Graphical User Interface (GUI)
 This module has the task to improve the GUI to achieve a good usability. Furthermore, the module deals with bug fixing, because bugs are caused by errors in the GUI and therefore must be prevented there as well.
 
@@ -94,7 +95,7 @@ Storage location:
 
 
 
-6.	Technical Concepts
+6. Technical Concepts
 6.1.	Persistence
 Persistence is given by the package format. AMLX packages can be created and edited by the plugin. This format is also used in AutomationML and therefore it is possible to open the AMLX packages and use them in the editor.
 
