@@ -34,7 +34,7 @@
   * [5.3 /BUG30/Generic Information Table Exception](#B3)
 * [6. References](#Ref)
 # 1. Goal <a name="Goal"/>
-The Goal of this project is to improve the existing software [[1](#1)]. The software is to be tested for quality defects applaying the typical usecases, paying attention to the usability and the "Look&Feel" of the user inter-face. Based on this, a usability concept will be developed and implemented.
+The Goal of this project is to improve the existing software [[1](#1)]. The software is to be tested for quality defects applying the typical use cases, paying attention to the usability and the "Look&Feel" of the user inter-face. Based on this, a usability concept will be developed and implemented.
 Another point is the support of additional model interfaces and the possibility to use AML interface libraries. 
 For the file extraction it should be possible to choose between the versions 2.15 and 3.0 of the CAEX output format.
 # 2. Use Cases <a name="UC"/>
