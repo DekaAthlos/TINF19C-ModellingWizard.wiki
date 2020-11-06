@@ -103,8 +103,6 @@ Functions that are already implemented should be fixed, that the plugin works wi
 
 # 3. Architectural Concept
 
-The Plugin is based on the work of a student team and a master student of the company Balluff, which already programmed the basic functionalities. Main part of the architecture is the GUI and the controller. The GUI displays all functionalities and the controller contains the logic.
-
 ## 3.1 Architectural Model
 
 Almost all the logic is contained in the controller, which thus forms the center of the entire system architecture and contains the functionalities. There is basically only one layer that is accessible to the user, the GUI.
