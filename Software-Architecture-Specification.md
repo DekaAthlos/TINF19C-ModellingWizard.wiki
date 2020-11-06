@@ -257,5 +257,3 @@ The program is only distributed on GitHub and GitHub is the only possible source
 
 | [1] | „Wikipedia,&quot; 4 November 2020. [Online]. Available: https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller. |
 | --- | --- |
-
-![](RackMultipart20201106-4-zv02k5_html_f18d5e2e3e45502b.jpg)Modelling Wizard | TINF19C | Team 2 |
