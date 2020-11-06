@@ -18,7 +18,7 @@
   * [3.7 /NF70/Header Overview](#NF7)
   * [3.8 /NF80/Design of the Button’s](#NF8)
   * [3.9 /NF90/Design of the Tab’s](#NF9)
-  * [3.10 /NF100/ Testability of AML device](#NF10)
+  * [3.10 /NF100/ Testability of AML device](#NF100)
 * [4. Functional Requirements](#F)
   * [4.1 /F10/ Link to Manual](#F1)
   * [4.2 /F20/ Add Button at Interfaces](#F2)
@@ -128,10 +128,11 @@ As shown in Figure 9, tabs are displayed differently and are not delimited by ed
 
 ![image](https://user-images.githubusercontent.com/72601495/97452607-34849f80-1935-11eb-9b35-88aa0de7552b.png)
 
+_Figure 17 NF90_
+
 ## 3.10. /NF100/ Testability of AML device <a name="NF100"/>
 A created AML device should be validated by the AML Component Checker.
 
-_Figure 17 NF90_
 # 4. Functional Requirements <a name="F"/>
 ## 4.1.	/F10/ Link to Manual <a name="F1"/>
 The link under help/manual must be placed on a page that can be reached.
