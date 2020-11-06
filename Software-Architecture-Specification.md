@@ -14,6 +14,7 @@ GUI	Graphical User Interface
 AML	Automation mark-up language is an open standard data format for storing and exchanging plant planning data.
 AMLX 	AML Package to store also not AML files in one package
 CAX	Standard of AML files
+
 2.	System Overview
 2.1.	System Environment
 The way to access and work with the plugin is via the AutomationML editor. There you can install the plugin and use the graphical interface. In the plugin you can create and edit AMLX packages to use them in the AutomationML editor.
@@ -26,6 +27,7 @@ In order to achieve the quality goals, different criteria are considered. These 
 Usability is the key aspect in the whole project. For this purpose, a GUI was created to enable the user to use it as easy as possible. Intuitive control is very important, but also an attractive design is necessary to create the highest possible user experi-ence. High user experience is essential for a plugin to be successful in simplifying work steps. (further information in the usability concept)
 2.3.2.	Bug fixing
 Functions that are already implemented should be fixed, that the plugin works with-out any errors or bugs, which are not intended. Another milestone to keep the quali-ty high is the fixing of bugs that cause unwanted behavior or even fatal errors.
+
 3.	Architectural Concept
 The Plugin is based on the work of a student team and a master student of the company Balluff, which already programmed the basic functionalities. Main part of the architecture is the GUI and the controller. The GUI displays all functionalities and the controller contains the logic.
 3.1.	Architectural Model
