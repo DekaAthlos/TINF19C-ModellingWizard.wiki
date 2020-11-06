@@ -209,17 +209,6 @@ To get an overview of the tests, the system test plan provides further informati
 The program is only distributed on GitHub and GitHub is the only possible source.
 
 
-# 7. Figures
-
-[Figure 1 - Architecture Model 5](#_Toc55376101)
-
-[Figure 2 – MVC Architecture [1] 6](/I:%5CDokumente%5CDH-BW%5C3.Semester%5CSoftware%20Engineering%5CTINF19C_SAS_Team_2_v0.2.docx#_Toc55376102)
-
-[Figure 3 - Component Diagram 6](#_Toc55376103)
-
-[Figure 4 - System Design 8](#_Toc55376104)
-
-
 # 8. References
 
 | [1] | „Wikipedia,&quot; 4 November 2020. [Online]. Available: https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller. |
