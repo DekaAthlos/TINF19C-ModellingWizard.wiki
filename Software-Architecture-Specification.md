@@ -53,9 +53,7 @@
 
 [6.10.Availability]
 
-**[7.] Figures**
-
-**[8.] References**
+**[7.] References**
 
  
 # 1. Introduction
