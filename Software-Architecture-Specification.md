@@ -28,9 +28,9 @@ _70178 Stuttgart_
 | 0.4 | 05.10.2020 | Simon Jess | System design, subsystem specification and technical concepts |
 | 1.0 | 12.11.2020 | Team 2 | Completion and formalization |
 
-[
+
 ## **Contents**
-](http://www.bredemeyer.com/papers.htm%20Inhalt)
+
 
 **[1.](#_Toc55385811)****Introduction 3**
 
