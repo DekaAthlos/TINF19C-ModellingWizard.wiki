@@ -138,11 +138,11 @@ This means that similar functions should be realized with the same sequences. Th
 Based on the criteria just defined, the graphical interface is adapted and optimized. Functionality is very important but should not negatively influence the usability. Nevertheless, compromises must be made in terms of feasibility.
 
 # 4. System design
+The system design specifies the architecture model. In special the AMLX package, IODD and GSD conversion interfaces. The system design also describes the types which can be loaded and saved as AMLX package.
 
 ![grafik](https://user-images.githubusercontent.com/72601083/98342081-31ae3c80-2010-11eb-85fa-bf48e3fa7872.png)
 _Figure 3 - System Design_
 
-The system design specifies the architecture model. In special the AMLX package, IODD and GSD conversion interfaces. The system design also describes the types which can be loaded and saved as AMLX package.
 
 # 5. Subsystem specification
 
