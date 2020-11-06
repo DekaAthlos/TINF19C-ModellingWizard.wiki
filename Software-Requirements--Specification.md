@@ -7,7 +7,7 @@
   * [2.4 <UC.004> “View device data and device interface data”](#UC4)
   * [2.5 <UC.005> “Reloading and editing an AML device description”](#UC5)
   * [2.6 <UC.006> “Add Attachments for the Device”](#UC6)
-  * [2.7 <UC.007> “Format output as CAEX version 2.15 and 3.0”](#UC7)
+  * [2.7 <UC.007> “Format output as CAEX version 2.15 or 3.0”](#UC7)
 * [3. Non-functional Requirements](#NF)
   * [3.1 /NF10/ Overview](#NF1)
   * [3.2 /NF20/ Load Attributes](#NF2)
@@ -131,7 +131,7 @@ As shown in Figure 9, tabs are displayed differently and are not delimited by ed
 _Figure 17 NF90_
 
 ## 3.10. /NF100/ Testability of AML device <a name="NF100"/>
-A created AML device should be validated by the AML Component Checker.
+A created AML device should be validated by the AML Component Checker.[[2](#2)]
 
 # 4. Functional Requirements <a name="F"/>
 ## 4.1.	/F10/ Link to Manual <a name="F1"/>
@@ -192,3 +192,5 @@ _Figure 24 F70_
 ## 5.3.	[/BUG30/Generic Information Table Exception](https://github.com/DekaAthlos/TINF19C-ModellingWizard/issues/7) <a name="B3"/>
 # 6. References <a name="Ref"/>
 [1] https://github.com/Rajkumarpulaparthi/ModellingWizard <a name="1"/>
+
+[2] https://amlcc.tarakos.de/Identity/Account/Login?ReturnUrl=%2F <a name="2"/>
