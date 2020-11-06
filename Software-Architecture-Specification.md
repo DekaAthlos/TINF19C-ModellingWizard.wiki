@@ -230,7 +230,7 @@ This module is about the functional extensions for file formats, for the CAEX fo
  |
 
 
-# 6.0 Technical Concepts
+# 6. Technical Concepts
 
 ## 6.1 Persistence
 
