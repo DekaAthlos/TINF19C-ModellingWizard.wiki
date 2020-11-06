@@ -147,7 +147,7 @@ The Plugin is based on the work of a student team and a master student of the co
   1.
 ## Architectural Model
 
-![](RackMultipart20201106-4-1cc97o3_html_99667f8cd1924828.png)Almost all the logic is contained in the controller, which thus forms the center of the entire system architecture and contains the functionalities. There is basically only one layer that is accessible to the user, the GUI.
+![](RackMultipart20201106-4-zv02k5_html_99667f8cd1924828.png)Almost all the logic is contained in the controller, which thus forms the center of the entire system architecture and contains the functionalities. There is basically only one layer that is accessible to the user, the GUI.
 
 _Figure 1 - Architecture Model_
 
@@ -155,7 +155,7 @@ As shown in figure 1, the controller is the main control unit. It is responsible
 
 The plugin was designed and developed in a Model-View-Control (MVC) architecture, which resembles a cycle.The user can use the plugin by accessing the GUI. However, the actions he performs in the GUI are not processed in the GUI but in the controller. The controller executes the changes, also called manipulations, in the background. The changes are then updated on the GUI, so that the user thinks that the changes were made directly in the GUI (compare figure 2).
 
-![](RackMultipart20201106-4-1cc97o3_html_acbfe8e0b1ce3af8.png)
+![](RackMultipart20201106-4-zv02k5_html_acbfe8e0b1ce3af8.png)
 
 Figure 2 – MVC Architecture [1]
 
@@ -185,7 +185,7 @@ Based on the criteria just defined, the graphical interface is adapted and optim
 1.
 # System design
 
-![](RackMultipart20201106-4-1cc97o3_html_e31cc7af25346473.png)
+![](RackMultipart20201106-4-zv02k5_html_e31cc7af25346473.png)
 
 _Figure 4 - System Design_
 
@@ -311,4 +311,4 @@ The program is only distributed on GitHub and GitHub is the only possible source
 | [1] | „Wikipedia,&quot; 4 November 2020. [Online]. Available: https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller. |
 | --- | --- |
 
-![](RackMultipart20201106-4-1cc97o3_html_f18d5e2e3e45502b.jpg)Modelling Wizard | TINF19C | Team 2 |
+![](RackMultipart20201106-4-zv02k5_html_f18d5e2e3e45502b.jpg)Modelling Wizard | TINF19C | Team 2 |
