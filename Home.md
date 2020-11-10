@@ -1,5 +1,2 @@
-Welcome to the TINF19C-ModellingWizard wiki!
+# Welcome to the Modelling Wizzard Wikii!
 
-* [Home](https://github.com/DekaAthlos/TINF19C-ModellingWizard/wiki)
-* [Software Requirements Specification](https://github.com/DekaAthlos/TINF19C-ModellingWizard/wiki/1.-Software-Requirements--Specification)
-* [Software Architecture Specification](https://github.com/DekaAthlos/TINF19C-ModellingWizard/wiki/2.-Software-Architecture-Specification)
