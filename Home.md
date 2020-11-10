@@ -1,2 +1,2 @@
-# Welcome to the Modelling Wizzard Wikii!
+# Welcome to the Modelling Wizzard Wiki!
 
