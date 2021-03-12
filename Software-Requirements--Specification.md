@@ -18,7 +18,6 @@
   * [3.7 /NF70/Header Overview](#NF7)
   * [3.8 /NF80/Design of the Button’s](#NF8)
   * [3.9 /NF90/Design of the Tab’s](#NF9)
-  * [3.10 /NF100/ Testability of AML device](#NF100)
 * [4. Functional Requirements](#F)
   * [4.1 /F10/ Link to Manual](#F1)
   * [4.2 /F20/ Add Button at Interfaces](#F2)
@@ -28,6 +27,7 @@
   * [4.6 /F60/Parameter Requirements](#F6)
   * [4.7 /F70/Delete Empty Fields](#F7)
   * [4.8 /F80/Delete Button](#F8)
+  * [4.9 /F90/ Testability of AML device](#F9)
 * [5. Bug Fixes](#B)
   * [5.1 /BUG10/Generic Information Exception](#B1)
   * [5.2 /BUG20/Electrical Interfaces Exception](#B2)
@@ -171,22 +171,23 @@ Model
 
 ![image](https://user-images.githubusercontent.com/72601495/97453561-27b47b80-1936-11eb-898e-177d127d86fb.png)
 
-_Figure 22 F50_
+_Figure 22 F60_
 ## 4.7.	/F70/Delete Empty Fields <a name="F7"/>
 Newly added empty fields remain even though they are empty and can be collected. This should be prevented. 
 
 ![image](https://user-images.githubusercontent.com/72601495/97453641-38fd8800-1936-11eb-9825-4019033c5f43.png)
 
-_Figure 23 F60_
+_Figure 23 F70_
 ## 4.8.	/F80/Delete Button <a name="F8"/>
 The "Delete" button under Generic Data and Interfaces is currently not working. The function to remove elements should be implemented.
 
 ![image](https://user-images.githubusercontent.com/72601495/97453741-516da280-1936-11eb-9e01-a09a6ec24a39.png)
 
-## 4.9. /F90/ Testability of AML device <a name="NF100"/>
+_Figure 24 F80_
+
+## 4.9. /F90/ Testability of AML device <a name="F90"/>
 A created AML device should be validated by the AML Component Checker.[[2](#2)]
 
-_Figure 24 F70_
 # 5. Bug Fixes <a name="B"/>
 ## 5.1.	[/BUG10/Generic Information Exception](https://github.com/DekaAthlos/TINF19C-ModellingWizard/issues/5) <a name="B1"/>
 ## 5.2.	[/BUG20/Electrical Interfaces Exception](https://github.com/DekaAthlos/TINF19C-ModellingWizard/issues/6) <a name="B2"/>
