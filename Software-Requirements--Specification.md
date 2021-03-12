@@ -185,7 +185,7 @@ The "Delete" button under Generic Data and Interfaces is currently not working. 
 
 _Figure 24 F80_
 
-## 4.9. /F90/ Testability of AML device <a name="F90"/>
+## 4.9. /F90/ Testability of AML device <a name="F9"/>
 A created AML device should be validated by the AML Component Checker.[[2](#2)]
 
 # 5. Bug Fixes <a name="B"/>
