@@ -130,8 +130,6 @@ As shown in Figure 9, tabs are displayed differently and are not delimited by ed
 
 _Figure 17 NF90_
 
-## 3.10. /NF100/ Testability of AML device <a name="NF100"/>
-A created AML device should be validated by the AML Component Checker.[[2](#2)]
 
 # 4. Functional Requirements <a name="F"/>
 ## 4.1.	/F10/ Link to Manual <a name="F1"/>
@@ -184,6 +182,9 @@ _Figure 23 F60_
 The "Delete" button under Generic Data and Interfaces is currently not working. The function to remove elements should be implemented.
 
 ![image](https://user-images.githubusercontent.com/72601495/97453741-516da280-1936-11eb-9e01-a09a6ec24a39.png)
+
+## 4.9. /F90/ Testability of AML device <a name="NF100"/>
+A created AML device should be validated by the AML Component Checker.[[2](#2)]
 
 _Figure 24 F70_
 # 5. Bug Fixes <a name="B"/>
