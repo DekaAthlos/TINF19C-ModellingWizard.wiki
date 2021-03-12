@@ -133,6 +133,7 @@ _Figure 17 NF90_
 
 
 # 4. Functional Requirements <a name="F"/>
+In this chapter, the functional requirements are described and illustrated with figures.
 ## 4.1.	/F10/ Link to Manual <a name="F1"/>
 The link under help/manual must be placed on a page that can be reached.
  
