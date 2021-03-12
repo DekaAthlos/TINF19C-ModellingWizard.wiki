@@ -70,6 +70,7 @@ _Figure 7 UC.006_
 
 _Figure 8 UC.007_
 # 3. Non-functional Requirements <a name="NF"/>
+In this chapter, the non-functional requirements are described and illustrated with figures.
 ## 3.1.	/NF10/ Overview <a name="NF1"/>
 The entire space should be used to display the work area more clearly.
 
