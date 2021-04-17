@@ -4,4 +4,4 @@
 * [3. Module Documentation]
 * [4. Systemtestplan]
 * [5. Systemtestreport]
-* [6. User Manual]
+* [6. User Manual](https://github.com/DekaAthlos/TINF19C-ModellingWizard/wiki/6.-User-Manual)
