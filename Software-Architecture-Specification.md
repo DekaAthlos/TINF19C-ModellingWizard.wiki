@@ -144,8 +144,6 @@ As a result, it was determined that one of our quality goals, in order to meet t
 
 ## 4.1 MOD.001: Graphical User Interface (GUI) <a name="SS1"/>
 
-This module and its submodules have the task to improve the GUI to achieve a good usabil-ity. Furthermore, the module deals with bug fixing, because bugs are caused by errors in the GUI and therefore must be prevented there as well.
-
 | <MOD.001>     | Graphical User Interface |
 | ------------- |-------------|
 | **System requirements covered:** | /NF10/, /NF20/, /NF30/, /NF40/, /NF50/, /NF60/, /NF70/, /NF80/, /NF90/, /NF100/, /F10/, /F20/, /F60/, /F70/, /F80/, /BUG10/, /BUG20/, /BUG30/ |
@@ -154,10 +152,7 @@ This module and its submodules have the task to improve the GUI to achieve a goo
 | **External Data:** | |
 | **Storage location:** |[SOURCE/DeviceDescription.Designer.cs](https://github.com/DekaAthlos/TINF19C-ModellingWizard/blob/fe511fcf108d6d63a6c35f3842293101b6d263dc/SOURCE/DeviceDescription.Designer.cs)|
 
-
 ## 4.2 MOD.002: Controller<a name="SS2"/>
-
-This module is about the functional extensions for file formats, for the CAEX formats files of version 2.15 and 3.0 should be possible.
 
 | <MOD.002>     | Controller |
 | ------------- |-------------|
