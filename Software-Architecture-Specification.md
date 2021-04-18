@@ -147,7 +147,7 @@ As a result, it was determined that one of our quality goals, in order to meet t
 | <MOD.001>     | Graphical User Interface |
 | ------------- |-------------|
 | **System requirements covered:** | /NF10/, /NF20/, /NF30/, /NF40/, /NF50/, /NF60/, /NF70/, /NF80/, /NF90/, /NF100/, /F10/, /F20/, /F60/, /F70/, /F80/, /BUG10/, /BUG20/, /BUG30/ |
-| **Services:** |The graphical user interface, is designed to recognize input from the user and send it to the controller by calling event functions:|
+| **Services:** |The graphical user interface, is designed to recognize input from the user and send it to the controller by calling event functions: |
 | **Interfaces:** | |
 | **External Data:** | |
 | **Storage location:** |[SOURCE/DeviceDescription.Designer.cs](https://github.com/DekaAthlos/TINF19C-ModellingWizard/blob/fe511fcf108d6d63a6c35f3842293101b6d263dc/SOURCE/DeviceDescription.Designer.cs)|
@@ -157,7 +157,7 @@ As a result, it was determined that one of our quality goals, in order to meet t
 | <MOD.002>     | Controller |
 | ------------- |-------------|
 | **System requirements covered:** | /F40/, /F50/ |
-| **Services:** |The controller is the logic distribution. It triggers the actions as soon as the GUI calls an event: <br>- Allow CAEX 3.0 as file format|
+| **Services:** |The controller is the logic distribution. It triggers the actions as soon as the GUI calls an event: |
 | **Interfaces:** | |
 | **External Data:** | |
 | **Storage location:** |[SOURCE/DeviceDescription.cs](https://github.com/DekaAthlos/TINF19C-ModellingWizard/blob/fe511fcf108d6d63a6c35f3842293101b6d263dc/SOURCE/DeviceDescription.cs)|
