@@ -164,7 +164,7 @@ This module is about the functional extensions for file formats, for the CAEX fo
 | **Services:** |The controller is the logic distribution. It triggers the actions as soon as the GUI calls an event: <br>- Allow CAEX 3.0 as file format|
 | **Interfaces:** ||
 | **External Data:** ||
-| **Storage location:** | --- |
+| **Storage location:** | SOURCE/DeviceDescription.Designer.cs |
 
 
 
