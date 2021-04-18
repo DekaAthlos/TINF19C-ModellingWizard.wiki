@@ -151,7 +151,7 @@ This module and its submodules have the task to improve the GUI to achieve a goo
 | **Services:** |The graphical user interface, is designed to recognize input from the user and send it to the controller by calling event functions:|
 | **Interfaces:** |-No interface used|
 | **External Data:** |-No external data required|
-| **Storage location:** | --- |
+| **Storage location:** |[SOURCE/DeviceDescription.Designer.cs](https://github.com/DekaAthlos/TINF19C-ModellingWizard/blob/fe511fcf108d6d63a6c35f3842293101b6d263dc/SOURCE/DeviceDescription.Designer.cs)|
 
 
 ## 4.2 MOD.002: Controller<a name="SS2"/>
@@ -164,7 +164,7 @@ This module is about the functional extensions for file formats, for the CAEX fo
 | **Services:** |The controller is the logic distribution. It triggers the actions as soon as the GUI calls an event: <br>- Allow CAEX 3.0 as file format|
 | **Interfaces:** ||
 | **External Data:** ||
-| **Storage location:** | SOURCE/DeviceDescription.Designer.cs |
+| **Storage location:** |[SOURCE/DeviceDescription.cs](https://github.com/DekaAthlos/TINF19C-ModellingWizard/blob/fe511fcf108d6d63a6c35f3842293101b6d263dc/SOURCE/DeviceDescription.cs)|
 
 
 
