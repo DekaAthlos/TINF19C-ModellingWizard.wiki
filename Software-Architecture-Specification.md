@@ -33,7 +33,7 @@
 | ------------- |-------------|-------------|-------------|
 | V0.1 | 26.10.2020 | Simon Jess | created |
 | V1.0 | 10.11.2020 | Simon Jess | last released version |
-| V1.1 | 15.03.2021 | Simon Jess | Remake of subsystem Specifications |
+| V1.1 | 15.03.2021 | Simon Jess | Remake of subsystem specifications |
 | V1.2 | 18.04.2021 | Simon Jess | Specify modules |
 
 
