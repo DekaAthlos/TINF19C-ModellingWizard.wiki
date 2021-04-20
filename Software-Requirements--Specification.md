@@ -338,7 +338,9 @@ As shown in Figure 14, other mandatory attributes should be highlighted in red. 
 The following attributes are mandatory: 
 Manufacturer, 
 ManufacturerURI, 
-Model
+Model,
+DeviceClass,
+ProductCode
 
 ![image](https://user-images.githubusercontent.com/72601495/97453561-27b47b80-1936-11eb-898e-177d127d86fb.png)
 
