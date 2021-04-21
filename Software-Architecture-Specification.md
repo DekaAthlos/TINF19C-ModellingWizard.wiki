@@ -88,7 +88,7 @@ Functions that are already implemented should be fixed, that the plugin works wi
 
 ## 3.1 Architectural Model <a name="AC1"/>
 
-The plugin was designed and developed in a Model-View-Control (MVC) architecture, which resembles a cycle. The user can use the plugin by accessing the GUI. However, the actions he performs in the GUI are not processed in the GUI but in the controller. The con-troller executes the changes, also called manipulations, in the background. The changes are then updated on the GUI, so that the user thinks that the changes were made directly in the GUI (compare figure 1).
+The plugin was designed and developed in a Model-View-Control (MVC) architecture, which resembles a cycle. The user can use the plugin by accessing the GUI. However, the actions he performs in the GUI are not processed in the GUI but in the controller. The controller executes the changes, also called manipulations, in the background. The changes are then updated on the GUI, so that the user thinks that the changes were made directly in the GUI (compare figure 1).
 
 
 ![grafik](https://user-images.githubusercontent.com/72601083/98341992-075c7f00-2010-11eb-8ca8-804dd3b36d0b.png)
