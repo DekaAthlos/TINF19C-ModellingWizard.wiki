@@ -1,6 +1,6 @@
 # Welcome to the Modelling Wizzard Wiki!
 
-![alt text](https://github.com/DekaAthlos/TINF19C-ModellingWizard/blob/master/PROJECT/Git/usability_concept.png "Usability Concept")
+![Untitled Diagram](https://user-images.githubusercontent.com/72601495/115686471-855fd880-a359-11eb-9db4-67f8615734dc.png "Usability Concept")
 
 ## About the wiki
 
