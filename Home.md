@@ -1,6 +1,6 @@
 # Welcome to the Modelling Wizzard Wiki!
 
-![Untitled Diagram](https://user-images.githubusercontent.com/72601495/115686471-855fd880-a359-11eb-9db4-67f8615734dc.png "Usability Concept")
+![Untitled Diagram](https://user-images.githubusercontent.com/72601495/116783012-a8426900-aa8c-11eb-82c1-d1eff7afb342.png "Usability Concept")
 
 ## About the wiki
 
