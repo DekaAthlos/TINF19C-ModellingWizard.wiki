@@ -39,3 +39,4 @@
 # 9. Appendix <a name="Appendix"/>
 ## 9.1 References <a name="References"/>
 ## 9.2 Code <a name="Code"/>
+The source code to this module can be found: [DeviceDescription.cs](https://github.com/DekaAthlos/TINF19C-ModellingWizard/blob/master/SOURCE/DeviceDescription.cs)
