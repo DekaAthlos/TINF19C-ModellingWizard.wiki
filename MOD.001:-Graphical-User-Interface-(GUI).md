@@ -45,12 +45,31 @@ This Module should provide the user the following features (only features that h
 3. Link to the Manual
 4. Load Attributes of the Generic Data on startup
 5. Load new Standard-Libraries e.g. Electrical Connector Library
-6. Optional: Auto-Update vendor and device name in Generic Data
+
+Optional:
+1. Auto-Update vendor and device name in Generic Data
+2. Additional visual changes
 
 ## 3.2	Requirements<a name="Requirements"/>
-The following requirements are implemented by this module: /NF10/, /NF20/, /NF30/, /NF40/, /NF50/, /NF60/, /NF70/, /NF80/, /NF90/, /F10/, /F20/, /F60/, /F70/, /BUG10/, /BUG20/, /BUG30/
+The following requirements are implemented by this module: /NF10/, /NF20/, /NF30/, /NF40/, /NF50/, /NF60/, /NF70/, /NF80/, /NF90/, /NF100/ /F10/, /F20/, /F60/, /F70/, /BUG10/, /BUG20/, /BUG30/, /BUG40/, /BUG50/, /BUG90/, /BUG100/.
 
-**/NF10/:**
+**/NF10/, /NF30/, /NF40/, /NF50/, /NF60/, /NF70/, /NF80/, /NF90/, /F10/:** These requirements are primarily just visual changes that should improve the usability of the GUI and give the user a better experience with the plugin. The main focus here is to make sure that all the space is used, the colors are rearranged and that the buttons can be used more intuitively. All the graphical changes have been implemented in the meantime. Other improvements have also been incorporated into the program to further increase usability.
+
+**/NF20/, /BUG40/:** This requirement is about loading the Generic Data of a new or opened file on startup. This is important to make it clearer to the user that certain parameters in the Generic Data attributes are mandatory (marked in red). If these attributes are not filled in, an error message appears, but the user does not know which attributes are missing in which class. This is fixed by this requirement. This function has been implemented. It displays attributes of the Generic Data to the user when a new file or an open file is selected. There was a bug which was fixed by the requirement /NF20/. If the attributes of the Generic Data class were not loaded, an empty file was exported when saving.
+
+**/NF100/:** This requirement is made for future developers on this project. 
+
+**/F20/:**
+
+**/F60/, /F70/:**
+
+**/BUG10/, /BUG20/, /BUG30/:**
+
+**/BUG50/:**
+
+**/BUG90/:**
+
+**/BUG100/:**
 
 ## 3.3	Module Context<a name="ModuleContext"/>
 
@@ -72,3 +91,5 @@ The following requirements are implemented by this module: /NF10/, /NF20/, /NF30
 
 ## 9.2 Code <a name="Code"/>
 The source code to this module can be found: [DeviceDescription.Designer.cs](https://github.com/DekaAthlos/TINF19C-ModellingWizard/blob/master/SOURCE/DeviceDescription.Designer.cs)
+
+Author: Phillip Tran
