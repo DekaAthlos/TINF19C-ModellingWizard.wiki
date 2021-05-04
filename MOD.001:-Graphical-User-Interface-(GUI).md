@@ -68,7 +68,7 @@ The following requirements are implemented by this module: /NF10/, /NF20/, /NF30
 # 9. Appendix <a name="Appendix"/>
 
 ## 9.1 References <a name="References"/>
- * [1. SRS](https://github.com/DekaAthlos/TINF19C-ModellingWizard/wiki/1.-Software-Requirements--Specification)
+ 1. [SRS](https://github.com/DekaAthlos/TINF19C-ModellingWizard/wiki/1.-Software-Requirements--Specification)
 
 ## 9.2 Code <a name="Code"/>
 The source code to this module can be found: [DeviceDescription.Designer.cs](https://github.com/DekaAthlos/TINF19C-ModellingWizard/blob/master/SOURCE/DeviceDescription.Designer.cs)
