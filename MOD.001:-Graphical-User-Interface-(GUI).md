@@ -65,15 +65,19 @@ The following requirements are implemented by this module: /NF10/, /NF20/, /NF30
 **/F60/, /F70/:** This requirement is about deleting rows of the tables for classes. The deletion has already been implemented, but it did not work properly. Only the content was deleted from the rows, the row itself was accordingly empty, but still existed. The deletion is now fully functional, and it can no longer happen that empty rows exist, since the user can only create new rows by dragging in classes.
 
 
-**/BUG10/, /BUG20/, /BUG30/:**
+**/BUG10/, /BUG20/, /BUG30/:** This bug has a high priority because it restricts the use of the plugin. There is an error message caught by the program. If you enter a new role name under Generic Data / Interfaces / Documents, then click on another field and then click again on one of the fields marked blue in Figure 1, you get an error. There is also an error that occurs when clicking on the triangle. So this is not an error message that was intended by the developer(s). This issue has been fixed by catching this error and handle the exception.
 
-**/BUG50/:** 
+![](https://user-images.githubusercontent.com/72601495/97195960-30794600-17ac-11eb-8a84-4cf5beabee08.png)  
+_Figure 1 /BUG10/, /BUG20/ & /BUG30/_
 
-![](https://user-images.githubusercontent.com/66569962/117162278-ec05dd00-adc2-11eb-8ac9-f6e7627d8b1b.png)
+**/BUG50/:** This bug is triggered when opening a new file. The "Vendor Name" label as shown in Figure 2 is changed to the path of the opened file, which should not happen. This bug has been fixed in the meantime.
 
-**/BUG90/:**
+![](https://user-images.githubusercontent.com/66569962/117162278-ec05dd00-adc2-11eb-8ac9-f6e7627d8b1b.png)  
+_Figure 2 /BUG50/_
 
-**/BUG100/:**
+**/BUG90/:** It turns out that there is a bug when saving the file. The explorer does not open consistently. So there were cases where the explorer did not open. This bug has been fixed. There are now two options for saving the file. "Save" opens an explorer where the location can be chosen. Save & Close" also opens an explorer, but when saving, the plugin's data is reset. This allows the user to create more files now.
+
+**/BUG100/:** There is another bug when you click on "Load Library". An explorer is opened, and all standard libraries are cleared on the right side of the display. But this should not happen if the user closes the explorer without having selected new libraries, so when he cancels the process. This bug has also been fixed.
 
 ## 3.3	Module Context<a name="ModuleContext"/>
 
