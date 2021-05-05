@@ -55,17 +55,21 @@ The following requirements are implemented by this module: /NF10/, /NF20/, /NF30
 
 **/NF10/, /NF30/, /NF40/, /NF50/, /NF60/, /NF70/, /NF80/, /NF90/, /F10/:** These requirements are primarily just visual changes that should improve the usability of the GUI and give the user a better experience with the plugin. The main focus here is to make sure that all the space is used, the colors are rearranged and that the buttons can be used more intuitively. All the graphical changes have been implemented in the meantime. Other improvements have also been incorporated into the program to further increase usability.
 
-**/NF20/, /BUG40/:** This requirement is about loading the Generic Data of a new or opened file on startup. This is important to make it clearer to the user that certain parameters in the Generic Data attributes are mandatory (marked in red). If these attributes are not filled in, an error message appears, but the user does not know which attributes are missing in which class. This is fixed by this requirement. This function has been implemented. It displays attributes of the Generic Data to the user when a new file or an open file is selected. There was a bug which was fixed by the requirement /NF20/. If the attributes of the Generic Data class were not loaded, an empty file was exported when saving.
+**/NF20/, /BUG40/:** This requirement is about loading the Generic Data of a new or opened file on startup. This is important to make it clearer to the user that certain parameters in the Generic Data attributes are mandatory (marked in red). If these attributes are not filled in, an error message appears, but the user does not know which attributes are missing in which class. This is fixed by this requirement. This function has been fulfilled. It displays attributes of the Generic Data to the user when a new file or an open file is selected. There was a bug which was fixed by the requirement /NF20/. If the attributes of the Generic Data class were not loaded, an empty file was exported when saving.
 
-**/NF100/:** This requirement is made for future developers on this project. 
 
-**/F20/:**
+**/NF100/:** This requirement is made for future developers on this project. Since the previous project was unfortunately not well maintained, variable names were not meaningful and there are a lot of dead code blocks, it is very difficult to get familiar with the project and develop the program further. This requirement deals with this problem. In the meantime many names have been replaced by meaningful names and many dead code blocks have been removed.
 
-**/F60/, /F70/:**
+**/F20/:** The last column of each table has a Checkbox called "Add to AML-File". This should be removed and every Class / Interface added should be automatically added to the File, without checking the Checkbox. This requirement has been realized. There is no need to check the "Add to AML-File"-Checkbox anymore.
+
+**/F60/, /F70/:** This requirement is about deleting rows of the tables for classes. The deletion has already been implemented, but it did not work properly. Only the content was deleted from the rows, the row itself was accordingly empty, but still existed. The deletion is now fully functional, and it can no longer happen that empty rows exist, since the user can only create new rows by dragging in classes.
+
 
 **/BUG10/, /BUG20/, /BUG30/:**
 
-**/BUG50/:**
+**/BUG50/:** 
+
+![](https://user-images.githubusercontent.com/66569962/117162278-ec05dd00-adc2-11eb-8ac9-f6e7627d8b1b.png)
 
 **/BUG90/:**
 
