@@ -1,6 +1,6 @@
 #### Table of Contents
 * [1. Scope](#Scope)
-* [2. Definitions](#Definitions)
+* [2. Abbreviations](#Abbreviations)
 * [3. Module Requirements](#ModuleRequirements)
   * [3.1 User View](#UserView)
   * [3.2 Requirements](#Requirements)
@@ -29,7 +29,7 @@ This module documentation explains the GUI in more detail. It shows how the plug
 
 It can also serve as a programming guide, if further features should be implemented.
 
-# 2. Definitions <a name="Definitions"/>
+# 2. Abbreviations <a name="Abbreviations"/>
 * **GUI** - Graphical User Interface
 * **SRS** - System Requirement Specification
 * **STP** - System Test Plan
@@ -61,13 +61,11 @@ The following requirements are implemented by this module: /NF10/, /NF20/, /NF30
 
 **/NF20/, /BUG40/:** This requirement is about loading the Generic Data of a new or opened file on startup. This is important to make it clearer to the user that certain parameters in the Generic Data attributes are mandatory (marked in red). If these attributes are not filled in, an error message appears, but the user does not know which attributes are missing in which class. This is fixed by this requirement. This function has been fulfilled. It displays attributes of the Generic Data to the user when a new file or an open file is selected. There was a bug which was fixed by the requirement /NF20/. If the attributes of the Generic Data class were not loaded, an empty file was exported when saving.
 
-
 **/NF100/:** This requirement is made for future developers on this project. Since the previous project [[2](#Reference2)] was unfortunately not well maintained, variable names were not meaningful and there are a lot of dead code blocks, it is very difficult to get familiar with the project and develop the program further. This requirement deals with this problem. In the meantime many names have been replaced by meaningful names and many dead code blocks have been removed.
 
 **/F20/:** The last column of each table has a Checkbox called "Add to AML-File". This should be removed and every Class / Interface added should be automatically added to the File, without checking the Checkbox. This requirement has been realized. There is no need to check the "Add to AML-File"-Checkbox anymore.
 
 **/F60/, /F70/:** This requirement is about deleting rows of the tables for classes. The deletion has already been implemented, but it did not work properly. Only the content was deleted from the rows, the row itself was accordingly empty, but still existed. The deletion is now fully functional, and it can no longer happen that empty rows exist, since the user can only create new rows by dragging in classes.
-
 
 **/BUG10/, /BUG20/, /BUG30/:** This bug has a high priority because it restricts the use of the plugin. There is an error message caught by the program. If you enter a new role name under Generic Data / Interfaces / Documents, then click on another field and then click again on one of the fields marked blue in Figure 1, you get an error. There is also an error that occurs when clicking on the triangle. So this is not an error message that was intended by the developer(s). This issue has been fixed by catching this error and handle the exception.
 
@@ -81,12 +79,13 @@ _Figure 2 /BUG50/_
 
 **/BUG90/:** It turns out that there is a bug when saving the file. The explorer does not open consistently. So there were cases where the explorer did not open. This bug has been fixed. There are now two options for saving the file. "Save" opens an explorer where the location can be chosen. Save & Close" also opens an explorer, but when saving, the plugin's data is reset. This allows the user to create more files now.
 
-**/BUG100/:** There is another bug when you click on "Load Library". An explorer is opened, and all standard libraries are cleared on the right side of the display. But this should not happen if the user closes the explorer without having selected new libraries, so when he cancels the process. This bug has also been fixed.
+**/BUG100/:** There is another bug when you click on "Load Library", an explorer is opened and all standard libraries are cleared on the right side of the display. But this should not happen if the user closes the explorer without having selected new libraries, so when he cancels the process. This bug has also been fixed.
 
 ## 3.3	Module Context<a name="ModuleContext"/>
-This module provides a graphical interface to 
+This module provides a graphical interface to the Plugin. By adding interfaces, filling and editing the attributes and attaching images and icons, the graphical interface should give the user a simplified way to create an AMLX file. It is tried to make the interface as practical as possible. To make this possible, for example, the standard class with the basic information is automatically loaded and the mandatory attributes are highlighted in color. If all information is correct, it will be passed to the controller [[5](#Reference5)], which will process the entered information. 
 
 # 4. Analysis <a name="Analysis"/>
+
 
 # 5. Design <a name="Design"/>
 ## 5.1 Risks <a name="Risks"/>
@@ -94,8 +93,46 @@ This module provides a graphical interface to
 # 6. Implementation <a name="Implementation"/>
 
 # 7. Module Tests <a name="ModuleTests"/>
+In this section all requirements will be tested separately on their functionality. Some requirements are not tested, because they have no function to test on.
 
 Further and more detailed Tests can be found here: [[3](#Reference3)] and [[4](#Reference4)]
+
+## 7.1 Component Testplan
+| Test-ID | Requirement-ID | Test Specification (Description) |
+| ------------- |-------------|-------------|
+| 1 | NF10 | This test verifies that the GUI uses the entire space |
+| 2 | NF20, BUG40 | This test verifies that the Generic Data Attributes are loaded on startup and that it doesn't safe an empty file, when the attributes haven't been loaded |
+| 3 | NF30 | This test verifies that the application toolbar is directly visible in the interface |
+| 4 | NF40 | This test verifies that the Plugin opens in a proper size (not minimized) |
+| 6 | NF60 | This test verifies that the attributes-tables aren't resizable  |
+| 7 | NF70 | This test verifies that the unnecessary grey field in the header tab has been removed |
+| 8 | F10 | This test verifies that the link under help / manual forwards to the right manual |
+| 9 | F20 | This test verifies that the "Add to AML-File" Column is removed and the functionality is still given |
+| 10 | F60 | This test verifies that there are no empty rows (except the first one) possible in the class tables |
+| 11 | F70 | This test verifies that the "delete"-button works properly |
+| 12 | BUG10, BUG20, BUG30 | This test verifies that all errors coming from BUG10, BUG20 or BUG30 are handled by the program |
+| 13 | BUG50 | This test verifies that the "Vendor Name"-label is not replace with the pathname of an opened file  |
+| 14 | BUG90 | This test verifies that the explorer opens constantly when the user tries to save a file |
+| 15 | BUG100 | This test verifies that the libraries aren't deleted when the user cancels the process of loading new libraries |
+
+## 7.2 Component Testreport
+| Test-ID | PASS / FAIL | When failed: Observation | Tester |
+| ------------- |-------------|-------------|-------------|
+| 1 | PASS | - | S. Jess |
+| 2 | PASS | - | P. Tran |
+| 3 | PASS | - | S. Jess |
+| 4 | PASS | - | S. Jess |
+| 5 | PASS | - | S. Jess |
+| 6 | PASS | - | S. Jess |
+| 7 | PASS | - | S. Jess |
+| 8 | PASS | - | P. Tran |
+| 9 | PASS | - | S. Jess |
+| 10 | PASS | - | P. Tran |
+| 11 | PASS | - | P. Tran |
+| 12 | PASS | - | S. Jess / P. Tran |
+| 13 | PASS | - | P. Tran |
+| 14 | PASS | - | P. Tran |
+| 15 | PASS | - | P. Tran |
 
 # 8. Summary <a name="Summary"/>
 
@@ -106,6 +143,8 @@ Further and more detailed Tests can be found here: [[3](#Reference3)] and [[4](#
 [2] Previous Project: https://github.com/Rajkumarpulaparthi/ModellingWizard<a name="Reference2"/>  
 [3] System Test Plan: https://github.com/DekaAthlos/TINF19C-ModellingWizard/wiki/4.-Systemtestplan<a name="Reference3"/>  
 [4] System Test Report: https://github.com/DekaAthlos/TINF19C-ModellingWizard/wiki/5.-Systemtestreport<a name="Reference4"/>  
+[5] MOD.002: Controller: https://github.com/DekaAthlos/TINF19C-ModellingWizard/wiki/MOD.002:-Controller<a name="Reference5"/>  
+
 ## 9.2 Code <a name="Code"/>
 The source code to this module can be found here: [DeviceDescription.Designer.cs](https://github.com/DekaAthlos/TINF19C-ModellingWizard/blob/master/SOURCE/DeviceDescription.Designer.cs)
 
