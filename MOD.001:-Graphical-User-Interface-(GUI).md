@@ -95,7 +95,7 @@ This module provides a graphical interface to
 
 # 7. Module Tests <a name="ModuleTests"/>
 
-For further and more detailed Tests can be found here: [[3](#Reference3)] and [[4](#Reference4)]
+Further and more detailed Tests can be found here: [[3](#Reference3)] and [[4](#Reference4)]
 
 # 8. Summary <a name="Summary"/>
 
