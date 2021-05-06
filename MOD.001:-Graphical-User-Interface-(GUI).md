@@ -10,6 +10,8 @@
   * [5.1 Risks](#Risks)
 * [6. Implementation](#Implementation)
 * [7. Module Tests](#ModuleTests)
+  * [7.1 Module Testplan](#ModuleTestplan)
+  * [7.2 Module Tesreport](#ModuleTestreport)
 * [8. Summary](#Summary)
 * [9. Appendix](#Appendix)
   * [9.1 References](#References)
@@ -93,11 +95,11 @@ This module provides a graphical interface to the Plugin. By adding interfaces, 
 # 6. Implementation <a name="Implementation"/>
 
 # 7. Module Tests <a name="ModuleTests"/>
-In this section all requirements will be tested separately on their functionality. Some requirements are not tested, because they have no function to test on.
+In this section nearly all requirements will be tested separately on their functionality. Some requirements are not tested, because they have no function to test on.
 
 Further and more detailed Tests can be found here: [[3](#Reference3)] and [[4](#Reference4)]
 
-## 7.1 Component Testplan
+## 7.1 Module Testplan <a name="ModuleTestplan"/>
 | Test-ID | Requirement-ID | Test Specification (Description) |
 | ------------- |-------------|-------------|
 | 1 | NF10 | This test verifies that the GUI uses the entire space |
@@ -115,7 +117,7 @@ Further and more detailed Tests can be found here: [[3](#Reference3)] and [[4](#
 | 14 | BUG90 | This test verifies that the explorer opens constantly when the user tries to save a file |
 | 15 | BUG100 | This test verifies that the libraries aren't deleted when the user cancels the process of loading new libraries |
 
-## 7.2 Component Testreport
+## 7.2 Module Testreport <a name="ModuleTestreport"/>
 | Test-ID | PASS / FAIL | When failed: Observation | Tester |
 | ------------- |-------------|-------------|-------------|
 | 1 | PASS | - | S. Jess |
@@ -135,6 +137,7 @@ Further and more detailed Tests can be found here: [[3](#Reference3)] and [[4](#
 | 15 | PASS | - | P. Tran |
 
 # 8. Summary <a name="Summary"/>
+This module was successfully implemented with all requirements. The GUI now has a new design that is more intuitive, user-friendly and beautiful. By testing the GUI, some bugs have appeared, which have been additionally fixed to make the user experience even better.
 
 # 9. Appendix <a name="Appendix"/>
 
