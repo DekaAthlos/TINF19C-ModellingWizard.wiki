@@ -137,7 +137,7 @@ Further and more detailed Tests can be found here: [[3](#Reference3)] and [[4](#
 | 15 | PASS | - | P. Tran |
 
 # 8. Summary <a name="Summary"/>
-This module was successfully implemented with all requirements. The GUI now has a new design that is more intuitive, user-friendly and beautiful. By testing the GUI, some bugs have appeared, which have been additionally fixed to make the user experience even better.
+This module was successfully implemented with all requirements. The GUI now has a new design that is more intuitive, user-friendly and cleaner. By testing the GUI, some bugs have appeared, which have been additionally fixed to make the user experience even better. Each error is handled by notifying the user what is wrong.
 
 # 9. Appendix <a name="Appendix"/>
 
