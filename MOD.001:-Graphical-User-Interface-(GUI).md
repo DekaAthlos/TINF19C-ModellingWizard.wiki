@@ -69,7 +69,7 @@ The following requirements are implemented by this module: /NF10/, /NF20/, /NF30
 
 **/F60/, /F70/:** This requirement is about deleting rows of the tables for classes. The deletion has already been implemented, but it did not work properly. Only the content was deleted from the rows, the row itself was accordingly empty, but still existed. The deletion is now fully functional, and it can no longer happen that empty rows exist, since the user can only create new rows by dragging in classes.
 
-**/BUG10/, /BUG20/, /BUG30/:** This bug has a high priority because it restricts the use of the plugin. There is an error message caught by the program. If you enter a new role name under Generic Data / Interfaces / Documents, then click on another field and then click again on one of the fields marked blue in Figure 1, you get an error. There is also an error that occurs when clicking on the triangle. So this is not an error message that was intended by the developer(s). This issue has been fixed by catching this error and handle the exception.
+**/BUG10/, /BUG20/, /BUG30/:** This bug has a high priority because it restricts the usability of the plugin. There is an error message caught by the program. If you enter a new role name under Generic Data / Interfaces / Documents, then click on another field and then click again on one of the fields marked blue in Figure 1, you get an error. There is also an error that occurs when clicking on the triangle. So this is not an error message that was intended by the developer(s). This issue has been fixed by catching this error and handle the exception.
 
 ![](https://user-images.githubusercontent.com/72601495/97195960-30794600-17ac-11eb-8a84-4cf5beabee08.png)  
 _Figure 1 /BUG10/, /BUG20/ & /BUG30/_
