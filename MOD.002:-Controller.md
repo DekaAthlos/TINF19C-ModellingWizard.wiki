@@ -127,7 +127,7 @@ Further and more detailed Tests can be found here: [[3](#Reference3)] and [[4](#
 | 11 | FAIL | [LINK TO ISSUE](https://github.com/DekaAthlos/TINF19C-ModellingWizard/issues/61) | J. Schmidt |
 
 # 8. Summary <a name="Summary"/>
-Most of the module requirements have been implemented successfully. The Controller has now 
+Most of the module requirements have been implemented successfully.
 
 # 9. Appendix <a name="Appendix"/>
 
