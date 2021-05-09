@@ -27,7 +27,7 @@
 ***
 
 # 1. Scope <a name="Scope"/>
-This module documentation explains the GUI in more detail. It shows how the plugin is graphically structured and which features are implemented. The individual functions are tested in advance [[1](#Reference1)] and their results are documented here. If there are existing problems, they are also listed here and possible solutions are explained in more detail.
+This module documentation explains the GUI in more detail. It shows how the plugin is graphically structured and which features are implemented. The individual functions [[1](#Reference1)] are tested in advance and their results are documented here. If there are existing problems, they are also listed here and possible solutions are explained in more detail.
 
 It can also serve as a programming guide, if further features should be implemented.
 
