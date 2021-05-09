@@ -79,7 +79,7 @@ _Figure 1 /BUG10/, /BUG20/ & /BUG30/_
 ![](https://user-images.githubusercontent.com/66569962/117162278-ec05dd00-adc2-11eb-8ac9-f6e7627d8b1b.png)  
 _Figure 2 /BUG50/_
 
-**/BUG90/:** It turns out that there is a bug when saving the file. The explorer does not open consistently. So there were cases where the explorer did not open. This bug has been fixed. There are now two options for saving the file. "Save" opens an explorer where the location can be chosen. Save & Close" also opens an explorer, but when saving, the plugin's data is reset. This allows the user to create more files now.
+**/BUG90/:** It turns out that there is a bug when saving the file. The explorer does not open consistently. So there were cases where the explorer did not open. This bug has been fixed. There are now two options for saving the file. "Save" opens an explorer where the location can be chosen. "Save & Close" also opens an explorer, but when saving, the plugin's data is reset. This allows the user to create more files now.
 
 **/BUG100/:** There is another bug when you click on "Load Library", an explorer is opened and all standard libraries are cleared on the right side of the display. But this should not happen if the user closes the explorer without having selected new libraries, so when he cancels the process. This bug has also been fixed.
 
