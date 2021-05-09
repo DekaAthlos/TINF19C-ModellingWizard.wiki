@@ -106,16 +106,16 @@ Further and more detailed Tests can be found here: [[3](#Reference3)] and [[4](#
 | 2 | NF20, BUG40 | This test verifies that the Generic Data Attributes are loaded on startup and that it doesn't safe an empty file, when the attributes haven't been loaded |
 | 3 | NF30 | This test verifies that the application toolbar is directly visible in the interface |
 | 4 | NF40 | This test verifies that the Plugin opens in a proper size (not minimized) |
-| 6 | NF60 | This test verifies that the attributes-tables aren't resizable  |
-| 7 | NF70 | This test verifies that the unnecessary grey field in the header tab has been removed |
-| 8 | F10 | This test verifies that the link under help / manual forwards to the right manual |
-| 9 | F20 | This test verifies that the "Add to AML-File" Column is removed and the functionality is still given |
-| 10 | F60 | This test verifies that there are no empty rows (except the first one) possible in the class tables |
-| 11 | F70 | This test verifies that the "delete"-button works properly |
-| 12 | BUG10, BUG20, BUG30 | This test verifies that all errors coming from BUG10, BUG20 or BUG30 are handled by the program |
-| 13 | BUG50 | This test verifies that the "Vendor Name"-label is not replace with the pathname of an opened file  |
-| 14 | BUG90 | This test verifies that the explorer opens constantly when the user tries to save a file |
-| 15 | BUG100 | This test verifies that the libraries aren't deleted when the user cancels the process of loading new libraries |
+| 5 | NF60 | This test verifies that the attributes-tables aren't resizable  |
+| 6 | NF70 | This test verifies that the unnecessary grey field in the header tab has been removed |
+| 7 | F10 | This test verifies that the link under help / manual forwards to the right manual |
+| 8 | F20 | This test verifies that the "Add to AML-File" Column is removed and the functionality is still given |
+| 9 | F60 | This test verifies that there are no empty rows (except the first one) possible in the class tables |
+| 10 | F70 | This test verifies that the "delete"-button works properly |
+| 11 | BUG10, BUG20, BUG30 | This test verifies that all errors coming from BUG10, BUG20 or BUG30 are handled by the program |
+| 12 | BUG50 | This test verifies that the "Vendor Name"-label is not replace with the pathname of an opened file  |
+| 13 | BUG90 | This test verifies that the explorer opens constantly when the user tries to save a file |
+| 14 | BUG100 | This test verifies that the libraries aren't deleted when the user cancels the process of loading new libraries |
 
 ## 7.2 Module Testreport <a name="ModuleTestreport"/>
 | Test-ID | PASS / FAIL | When failed: Observation | Tester |
@@ -130,11 +130,10 @@ Further and more detailed Tests can be found here: [[3](#Reference3)] and [[4](#
 | 8 | PASS | - | P. Tran |
 | 9 | PASS | - | S. Jess |
 | 10 | PASS | - | P. Tran |
-| 11 | PASS | - | P. Tran |
-| 12 | PASS | - | S. Jess / P. Tran |
+| 11 | PASS | - | S. Jess / P. Tran |
+| 12 | PASS | - | P. Tran |
 | 13 | PASS | - | P. Tran |
 | 14 | PASS | - | P. Tran |
-| 15 | PASS | - | P. Tran |
 
 # 8. Summary <a name="Summary"/>
 This module was successfully implemented with all requirements. The GUI now has a new design that is more intuitive, user-friendly and cleaner. By testing the GUI, some bugs have appeared, which have been additionally fixed to make the user experience even better. Each error is handled by notifying the user what is wrong.
