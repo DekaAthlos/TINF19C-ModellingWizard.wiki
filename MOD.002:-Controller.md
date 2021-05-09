@@ -27,20 +27,60 @@
 ***
 
 # 1. Scope <a name="Scope"/>
-This module documentation explains the GUI in more detail. It shows how the plugin is graphically structured and which features are implemented. The individual functions are tested in advance [[1](#Reference1)] and their results are documented here. If there are existing problems, they are also listed here and possible solutions are explained in more detail.
+This module documentation explains the Controller in more detail. It shows how the plugin is working in the backend for example how files are imported/exported and which features are implemented. The individual functions [[1](#Reference1)] are tested in advance and their results are documented here. If there are existing problems, they are also listed here and possible solutions are explained in more detail.
 
 It can also serve as a programming guide, if further features should be implemented.
 
 # 2. Abbreviations <a name="Abbreviations"/>
+* **AMLX** - AML Package
+* **CAEX** - Computer Aided Engineering Exchange
+* **URI** - Uniform Resource Identifier
 
 # 3. Module Requirements <a name="ModuleRequirements"/>
 ## 3.1	User View<a name="UserView"/>
 This Module should provide the user the following features (only features that have been edited or implemented):
 
+1. An opportunity to create an AMLX File
+    * Add Role Classes
+    * Add Interfaces
+    * Add Attachments (like ComponentIcon or ManufacturerIcon)
+2. Export the created AMLX File
+3. Import other AMLX Files
+4. Load new Libraries
+
 ## 3.2	Requirements<a name="Requirements"/>
 The following requirements are implemented by this module: /NF100/, /F30/, /F40/, /F50/, /F80/, /BUG60/, /BUG70/, /BUG80/, /BUG110/, /BUG120/, /BUG130/, /BUG140/.
 
 **/NF100/:** This requirement is made for future developers on this project. Since the previous project [[2](#Reference2)] was unfortunately not well maintained, variable names were not meaningful and there are a lot of dead code blocks, it is very difficult to get familiar with the project and develop the program further. This requirement deals with this problem. In the meantime many names have been replaced by meaningful names and many dead code blocks have been removed.
+
+**/F30/:** This requirement is about adding new interfaces from another type. It is already possible to add electrical interfaces to the AMLX file. Now it should be possible to add more interfaces of type hydraulic and mechanical. So the user can not only create electrical devices, but also create an AMLX file for hydraulic and mechanical components. This requirement has been implemented, but still cannot be applied concretely, because the libraries are missing. The libraries are important to load the correct attributes for the respective devices. Custom attributes should not be allowed, because this would violate the general rules for unique devices and interfaces.
+
+**/F40/:** This requirement is about exporting the file in the correct CAEX version. In the previous project [[2](#Requirement2)] this was version 2.0. The latest version and the one to be implemented is 3.0. CAEX is a neutral data format for storing hierarchical object information. The versions differ in their standards. Version 3.0 is standardized in IEC 62424:2016 and DIN EN 62424:2017-12. This requirement has been implemented.
+
+**/F50/:** This requirement is about mandatory parameter requirements. It is important that some attributes are entered before the AMLX file can be exported. The following parameters from the Generic Data are mandatory: Manufacturer, ManufacturerURI, Model, DeviceClass and ProductCode. These should be marked in red in the attribute table. In addition, it should be checked whether these fields have really been entered. If this is not the case, the user should be informed. This requirement was also implemented. It now checks whether the fields are filled in or not. If one of these fields is not filled in, an error message is returned to the user. It also checks if the ManufacturerURI is a URI.
+
+**/F80/:** This requirement is about the [AML Component Checker](https://amlcc.tarakos.de/). The file is to be checked against the AMLX standards. It is checked whether the structure of the file fits and whether all libraries are present.
+
+**/BUG60/:** This bug is triggered when there is no "Device Name" or "Vendor Name" set, and you try to save the file. The explorer opens and after a location is chosen the program informs the user that the file misses data and can not be saved. This should be checked earlier, before opening the save dialog. This bug has been fixed.
+It now checks if the "Device Name" and the "Vendor Name" is not null before opening the save dialog.
+
+**/BUG70/:** This bug is triggered when trying to open a file. If the user opens a new file but cancels the process, the Plugin-Interface gets cleared, and it throws an error. The error is generated because, it checks for a path and tries to pass it to a function, but if you cancel the process the path is null. This bug has been fixed as well. Now it is possible to cancel the opening process without getting a cleared Interface and without throwing an error.
+
+**/BUG80/:** This bug is triggered when trying to overwrite an old already saved file. If the user opens an old file and changes nothing, then tries to save the file, a new file is generated. You have no option to overwrite the file, because it always appends an .amlx to the file name. The bug has been fixed, and it is now possible to overwrite files. If an .amlx appendix has already been attached, then no new .amlx appendix is attached. 
+
+**/BUG110/:** This bug is triggered when trying to save a file. If the user clicks on save and cancels the process, then tries to save it again it saves an empty file. This bug has been fixed.
+
+**/BUG120/:** This bug is triggered when trying to save a file. If the user opens an amlx file in the directory of the file a temporary file with .aml appendix is created. After saving the file a new amlx file is created and the temporary aml file is deleted. The problem is that the logic behind this deletes all files in the directory not ending with .amlx instead of just deleting the temporary .aml file.
+
+**/BUG130/:** This bug is about the role class libraries. If the user adds multiple Role Class Libraries and saves the file, closes it and opens it again, only the first and the last library is shown. Also all Attributes have the same Attributes table of the first library.
+
+![](https://user-images.githubusercontent.com/72601474/116242135-e9253f80-a765-11eb-93cb-448aa1078af1.PNG)  
+_Figure 1_
+
+![](https://user-images.githubusercontent.com/72601474/116242149-ecb8c680-a765-11eb-9f03-bffee6c30e7f.PNG)  
+_Figure 2_
+
+**/BUG140/:**
 
 ## 3.3	Module Context<a name="ModuleContext"/>
 
@@ -62,7 +102,7 @@ Further and more detailed Tests can be found here: [[3](#Reference3)] and [[4](#
 | 1 | F30 | This test verifies that it is possible to add Mechanical and Hydraulic Interfaces |
 | 2 | F40 | This test verifies that the CAEX output version of the exported AMLX-file is 3.0 |
 | 3 | F50 | This test verifies that the mandatory attributes are highlighted and checked before exporting a file |
-| 4 | F80 | This test verifies if it can pass the [AMLX Checker](https://amlcc.tarakos.de/) |
+| 4 | F80 | This test verifies if it can pass the [AMLX Component Checker](https://amlcc.tarakos.de/) |
 | 5 | BUG60 | This test verifies that the "Device Name" and "Vendor Name" is given before the save dialog opens |
 | 6 | BUG70 | This test verifies that the current file is only cleared when the whole opening process has been finished |
 | 7 | BUG80 | This test verifies that it is possible to overwrite files |
@@ -87,6 +127,7 @@ Further and more detailed Tests can be found here: [[3](#Reference3)] and [[4](#
 | 11 | FAIL | [LINK TO ISSUE](https://github.com/DekaAthlos/TINF19C-ModellingWizard/issues/61) | J. Schmidt |
 
 # 8. Summary <a name="Summary"/>
+Most of the module requirements have been implemented successfully. The Controller has now 
 
 # 9. Appendix <a name="Appendix"/>
 
