@@ -81,6 +81,7 @@ _Figure 1_ Save file
 _Figure 2_ After opening a file
 
 ## 3.3	Module Context<a name="ModuleContext"/>
+This module provides the backend of the Plugin. It is responsible for ensuring that the data in the graphical user interface [[5](#Reference5)] is all correct and also that all the required data is in place. The data entered is then processed by the controller and put into the correct structure. If any information for creating an AMLX file is missing, the user will be informed about it via a specific error message. Images are attached as an external file in the AMLX container. Interfaces, role class and all associated libraries are stored in the root-aml file. Afterwards the file can be exported. The controller is also responsible for allowing the import of AMLX files. If this is not possible the user will be informed.
 
 # 4. Analysis <a name="Analysis"/>
 
