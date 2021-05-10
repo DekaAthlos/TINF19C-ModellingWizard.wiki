@@ -91,7 +91,7 @@ This module provides the backend of the Plugin. It is responsible for ensuring t
 # 6. Implementation <a name="Implementation"/>
 
 # 7. Module Tests <a name="ModuleTests"/>
-In this section nearly all requirements will be tested separately on their functionality. Some requirements are not tested, because they have no function to test on.
+In this section all requirements will be tested separately on their functionality.
 
 Further and more detailed Tests can be found here: [[3](#Reference3)] and [[4](#Reference4)]
 
