@@ -94,7 +94,7 @@ The graphical user interface must provide the user with a simple, intuitive way 
 
 
 ## 5.1 Risks <a name="Risks"/>
-The graphical user interface was created using the .NET for Windows framework, more specifically the GUI toolkit called Windows Forms, which is tested and maintained by Microsoft. The risk is that the development depends on the usability of the toolkit. Should Microsoft no longer support the maintenance of Windows Forms there could be complications in the display. As a result, it cannot be excluded that the display will work 100%. 
+The graphical user interface was created using the .NET for Windows framework, more specifically the GUI toolkit called Windows Forms, which is tested and maintained by Microsoft. The risk is that the development depends on the usability of the toolkit. If Microsoft no longer supports the maintenance of Windows Forms there could be complications in the displaying the Plugin. As a result, it cannot be excluded that the display will work 100%.
 
 Another risk related to the fact that the program was programmed as a plugin is that it can only be used with the "AutomationML" application. If the plugin is no longer compatible with the AutomationML application, for various reasons, the plugin is unusable. 
 
