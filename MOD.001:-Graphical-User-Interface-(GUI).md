@@ -87,12 +87,24 @@ _Figure 2 /BUG50/_
 This module provides a graphical interface to the Plugin. By adding interfaces, filling and editing the attributes and attaching images and icons, the graphical interface should give the user a simplified way to create an AMLX file. It is tried to make the interface as practical as possible. To make this possible, for example, the standard class with the basic information is automatically loaded and the mandatory attributes are highlighted in color. If all information is correct, it will be passed to the controller [[5](#Reference5)], which will process the entered information. 
 
 # 4. Analysis <a name="Analysis"/>
+The graphical user interface must provide the user with a simple, intuitive way to create an AMLX file, as already explained in Chapter 3.
 
+Since the project is based on a predecessor project [2](#Reference2), in the following paragraphs the usability of the predecessor will be analyzed first.
 
 # 5. Design <a name="Design"/>
+
 ## 5.1 Risks <a name="Risks"/>
+The graphical user interface was created using the .NET for Windows framework, more specifically the GUI toolkit called Windows Forms, which is tested and maintained by Microsoft. The risk is that the development depends on the usability of the toolkit. Should Microsoft no longer support the maintenance of Windows Forms there could be complications in the display. As a result, it cannot be excluded that the display will work 100%. 
+
+Another risk related to the fact that the program was programmed as a plugin is that it can only be used with the "AutomationML" application. If the plugin is no longer compatible with the AutomationML application, for various reasons, the plugin is unusable. 
+
+A small, but still noteworthy risk are shapes that are not available and therefore cannot be implemented. For example, buttons are linked to certain designpatterns. It is therefore not possible to customize the button the way you want. However, this is only a small risk, since WindowsForms offers quite a lot of design freedom.
 
 # 6. Implementation <a name="Implementation"/>
+The graphical user interface is implemented with the GUI toolkit WindowsForm as already mentioned in chapter 5.1. This toolkit allows changes to be made directly in a graphical interface in visual studio. As you can see in Figure 3, you can simply change the properties of an object. It is also possible to bind functions to specific events. This way the functions are bound from the Controller-Module to the GUI. Creating objects and modifying their properties creates automatically generated code, which is stored in a .cs file. This also makes it possible to modify the code the way the developer prefers it. This means that the developer is not bound to the graphical interface, but can also modify the code manually. All the requirements related to this module have been implemented with WindowsForms.
+
+![image](https://user-images.githubusercontent.com/66569962/117717847-9fb00800-b1db-11eb-9bb5-198ddf125980.png)  
+_Figure 3 WindowsForms Properties Menu_
 
 # 7. Module Tests <a name="ModuleTests"/>
 In this section nearly all requirements will be tested separately on their functionality. Some requirements are not tested, because they have no function to test on.
