@@ -87,11 +87,11 @@ _Figure 2 /BUG50/_
 This module provides a graphical interface to the Plugin. By adding interfaces, filling and editing the attributes and attaching images and icons, the graphical interface should give the user a simplified way to create an AMLX file. It is tried to make the interface as practical as possible. To make this possible, for example, the standard class with the basic information is automatically loaded and the mandatory attributes are highlighted in color. If all information is correct, it will be passed to the controller [[5](#Reference5)], which will process the entered information. 
 
 # 4. Analysis <a name="Analysis"/>
-The graphical user interface must provide the user with a simple, intuitive way to create an AMLX file, as already explained in Chapter 3.
-
-Since the project is based on a predecessor project [2](#Reference2), in the following paragraphs the usability of the predecessor will be analyzed first.
+The graphical user interface must provide the user with a simple, intuitive way to create an AMLX file, as already explained in Chapter 3. This requires the ability for the user to interactively enter information and be supported by the user interface. This support could be, for example, the dragging of libraries into the desired field or also to specify which attributes must be filled in. It must be checked whether the user has entered all the required data. If this is not the case, an appropriate error message must be returned to the user, so that he knows what he must do to improve this error. If other problems occur because the user does something unexpected or something that is requested by the program but gets in the way of the export, a specific error message must also be returned.
 
 # 5. Design <a name="Design"/>
+
+
 
 ## 5.1 Risks <a name="Risks"/>
 The graphical user interface was created using the .NET for Windows framework, more specifically the GUI toolkit called Windows Forms, which is tested and maintained by Microsoft. The risk is that the development depends on the usability of the toolkit. Should Microsoft no longer support the maintenance of Windows Forms there could be complications in the display. As a result, it cannot be excluded that the display will work 100%. 
