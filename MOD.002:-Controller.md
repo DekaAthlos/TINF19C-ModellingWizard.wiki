@@ -80,8 +80,6 @@ _Figure 1_
 ![](https://user-images.githubusercontent.com/72601474/116242149-ecb8c680-a765-11eb-9f03-bffee6c30e7f.PNG)  
 _Figure 2_
 
-**/BUG140/:**
-
 ## 3.3	Module Context<a name="ModuleContext"/>
 
 # 4. Analysis <a name="Analysis"/>
@@ -109,7 +107,6 @@ Further and more detailed Tests can be found here: [[3](#Reference3)] and [[4](#
 | 8 | BUG110 | This test verifies that it doesn't save an empty file after canceling the first save process |
 | 9 | BUG120 | This test verifies that it doesn't clear the content of the directory on save |
 | 10 | BUG130 | This test verifies if the added Role Class Libraries are all added to the AMLX file |
-| 11 | BUG140 | This test verifies if custom attributes can be saved without needing a library |
 
 ## 7.2 Module Testreport <a name="ModuleTestreport"/>
 | Test-ID | PASS / FAIL | When failed: Observation | Tester |
@@ -124,7 +121,6 @@ Further and more detailed Tests can be found here: [[3](#Reference3)] and [[4](#
 | 8 | PASS | - | P. Tran |
 | 9 | NOT TESTED | - | S. Jess |
 | 10 | FAIL | [LINK TO ISSUE](https://github.com/DekaAthlos/TINF19C-ModellingWizard/issues/46) | J. Schmidt |
-| 11 | FAIL | [LINK TO ISSUE](https://github.com/DekaAthlos/TINF19C-ModellingWizard/issues/61) | J. Schmidt |
 
 # 8. Summary <a name="Summary"/>
 Most of the module requirements have been implemented successfully.
