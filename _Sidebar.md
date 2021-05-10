@@ -1,4 +1,4 @@
-![images](https://github.com/DekaAthlos/TINF19C-ModellingWizard/blob/master/PROJECT/Git/automationML.png?raw=true)
+![images](https://opcfoundation.org/wp-content/uploads/2020/04/2020427-automation-ml-1.png)
 * [Home](https://github.com/DekaAthlos/TINF19C-ModellingWizard/wiki)  
 * [1. Software Requirements Specification](https://github.com/DekaAthlos/TINF19C-ModellingWizard/wiki/1.-Software-Requirements--Specification)  
 * [2. Software Architecture Specification](https://github.com/DekaAthlos/TINF19C-ModellingWizard/wiki/2.-Software-Architecture-Specification)  
