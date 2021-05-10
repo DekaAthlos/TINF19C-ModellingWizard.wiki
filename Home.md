@@ -1,6 +1,6 @@
 # Welcome to the Modelling Wizard Wiki!
 
-![Untitled Diagram](https://user-images.githubusercontent.com/72601495/116783012-a8426900-aa8c-11eb-82c1-d1eff7afb342.png "Usability Concept" =250x)
+![Untitled Diagram](https://user-images.githubusercontent.com/72601495/116783012-a8426900-aa8c-11eb-82c1-d1eff7afb342.png "Usability Concept" =100x)
 
 ## About the wiki
 
