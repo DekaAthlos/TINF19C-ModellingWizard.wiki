@@ -75,10 +75,10 @@ It now checks if the "Device Name" and the "Vendor Name" is not null before open
 **/BUG130/:** This bug is about the role class libraries. If the user adds multiple Role Class Libraries and saves the file, closes it and opens it again, only the first and the last library is shown. Also all Attributes have the same Attributes table of the first library.
 
 ![](https://user-images.githubusercontent.com/72601474/116242135-e9253f80-a765-11eb-93cb-448aa1078af1.PNG)  
-_Figure 1_
+_Figure 1_ Save file
 
 ![](https://user-images.githubusercontent.com/72601474/116242149-ecb8c680-a765-11eb-9f03-bffee6c30e7f.PNG)  
-_Figure 2_
+_Figure 2_ After opening a file
 
 ## 3.3	Module Context<a name="ModuleContext"/>
 
