@@ -4,7 +4,7 @@
 
 ## About the Modelling Wizard
 
-The Modelling Wizard for Devices is a plugin that can be used to create or modify devices and interfaces. It can also be used to import IODD and GSDML, CAEX 2.15 adnd CAEX 3.0 files that will be converted to the AMLX (.aml; .amlx; .xml;) package. 
+The Modelling Wizard for Devices is a plugin that can be used to create or modify devices and interfaces. It can also be used to import IODD and GSDML, CAEX 2.15 and CAEX 3.0 files that will be converted to the AMLX (.aml; .amlx; .xml;) package. 
 
 ## Goals
 
