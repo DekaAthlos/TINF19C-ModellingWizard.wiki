@@ -85,10 +85,12 @@ This module provides the backend of the Plugin. It is responsible for ensuring t
 
 # 4. Analysis <a name="Analysis"/>
 
+
 # 5. Design <a name="Design"/>
 ## 5.1 Risks <a name="Risks"/>
 
 # 6. Implementation <a name="Implementation"/>
+
 
 # 7. Module Tests <a name="ModuleTests"/>
 In this section all requirements will be tested separately on their functionality.
