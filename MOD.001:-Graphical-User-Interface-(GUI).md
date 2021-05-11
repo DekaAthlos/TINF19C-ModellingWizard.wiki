@@ -90,8 +90,18 @@ This module provides a graphical interface to the Plugin. By adding interfaces, 
 The graphical user interface must provide the user with a simple, intuitive way to create an AMLX file, as already explained in Chapter 3. This requires the ability for the user to interactively enter information and be supported by the graphical user interface. This support could be, for example, the possibility to drag libraries into the desired field or also to specify which attributes must be filled in. It must be checked whether the user has entered all the required data. If this is not the case, an appropriate and specific error message must be returned to the user, so that he knows what he must do to improve this error. If other problems occur because the user does something unexpected or something that is requested by the program, but corrupts the export of the file, a specific error message must also be returned to the user.
 
 # 5. Design <a name="Design"/>
+The graphical user interface from the previous project was divided into three tabs. (Figure 3, 4, 5)
 
+ ![image](https://user-images.githubusercontent.com/66569962/117841532-6fb94100-b27d-11eb-8ce5-38c5300f5220.png)  
+_Figure 3 Generic Data Tab_
 
+![image](https://user-images.githubusercontent.com/66569962/117841566-75af2200-b27d-11eb-9747-294ce19542d4.png)  
+Figure 4 Interfaces Tab
+
+![image](https://user-images.githubusercontent.com/66569962/117841602-7b0c6c80-b27d-11eb-83cb-c9246d5a1517.png)  
+_Figure 5 Attachments Tab_
+
+The Generic Data Tab contains the Role Classes, which are important to store general information. The most important data is also stored there, such as the name of the device and the manufacturer name. In the Interfaces Tab interfaces are added, this could be for example an electrical interface that defines the pins of a USB socket in more detail. In the last tab it is possible to add further attachments to the file. For example a ComponentIcon or a ManufacturerIcon can be attached. Since all this was already given, only partially did not work as it should, this did not have to be implemented.
 
 ## 5.1 Risks <a name="Risks"/>
 The graphical user interface was created using the .NET for Windows framework, more specifically the GUI toolkit called Windows Forms, which is tested and maintained by Microsoft. The risk is that the development depends on the utilizability of the toolkit. If Microsoft no longer supports the maintenance of Windows Forms there could be complications displaying the Plugin. As a result, it cannot be excluded that the display will work with 100% accuracy.
@@ -104,7 +114,7 @@ A small, but still noteworthy risk are shapes that are not available, which ther
 The graphical user interface is implemented with the GUI toolkit WindowsForm as already mentioned in chapter 5.1. This toolkit allows changes to be made directly in a graphical interface in visual studio. As you can see in Figure 3, you can simply change the properties of an object. It is also possible to bind functions to specific events for example, when the user clicks on a specific object. This way the functions are bound from the Controller-Module [[5](#Reference5)] to the GUI. Creating objects and modifying their properties creates automatically generated code, which is stored in the [DeviceDescription.Designer.cs](#Code) file. This also makes it possible to modify the code the way the developer prefers it. This means that the developer is not bound to the graphical interface, but can also modify the code manually. All the requirements related to this module have been implemented with WindowsForms.
 
 ![image](https://user-images.githubusercontent.com/66569962/117717847-9fb00800-b1db-11eb-9bb5-198ddf125980.png)  
-_Figure 3 WindowsForms Properties Menu_
+_Figure 6 WindowsForms Properties Menu_
 
 # 7. Module Tests <a name="ModuleTests"/>
 In this section nearly all requirements will be tested separately on their functionality. Some requirements are not tested, because they have no function to test on.
