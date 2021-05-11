@@ -122,7 +122,7 @@ Further and more detailed Tests can be found here: [[3](#Reference3)] and [[4](#
 | 6 | PASS | - | P. Tran |
 | 7 | PASS | - | P. Tran |
 | 8 | PASS | - | P. Tran |
-| 9 | NOT TESTED | - | S. Jess |
+| 9 | PASS | - | S. Jess |
 | 10 | FAIL | [LINK TO ISSUE](https://github.com/DekaAthlos/TINF19C-ModellingWizard/issues/46) | J. Schmidt |
 
 # 8. Summary <a name="Summary"/>
