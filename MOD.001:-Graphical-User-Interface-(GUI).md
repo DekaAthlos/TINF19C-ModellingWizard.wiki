@@ -124,20 +124,20 @@ Further and more detailed Tests can be found here: [[3](#Reference3)] and [[4](#
 ## 7.1 Module Testplan <a name="ModuleTestplan"/>
 | Test-ID | Requirement-ID | Test Specification (Description) |
 | ------------- |-------------|-------------|
-| 1 | NF10 | This test verifies that the GUI uses the entire space |
-| 2 | NF20, BUG40 | This test verifies that the Generic Data Attributes are loaded on startup and that it doesn't safe an empty file, when the attributes haven't been loaded |
-| 3 | NF30 | This test verifies that the application toolbar is directly visible in the interface |
-| 4 | NF40 | This test verifies that the plugin opens in a proper size (not minimized) |
-| 5 | NF60 | This test verifies that the attributes-tables aren't resizable  |
-| 6 | NF70 | This test verifies that the unnecessary grey field in the header tab has been removed |
-| 7 | F10 | This test verifies that the link under help / manual forwards to the right manual |
-| 8 | F20 | This test verifies that the "Add to AML-File" Column is removed and the functionality is still given |
-| 9 | F60 | This test verifies that there are no empty rows (except the first one) possible in the class tables |
-| 10 | F70 | This test verifies that the "delete"-button works properly |
-| 11 | BUG10, BUG20, BUG30 | This test verifies that all errors coming from BUG10, BUG20 or BUG30 are handled by the program |
-| 12 | BUG50 | This test verifies that the "Vendor Name"-label is not replace with the pathname of an opened file  |
-| 13 | BUG90 | This test verifies that the explorer opens constantly when the user tries to save a file |
-| 14 | BUG100 | This test verifies that the libraries aren't deleted when the user cancels the process of loading new libraries |
+| 1 | [NF10](https://github.com/DekaAthlos/TINF19C-ModellingWizard/issues/47) | This test verifies that the GUI uses the entire space |
+| 2 | [NF20, BUG40](https://github.com/DekaAthlos/TINF19C-ModellingWizard/issues/14) | This test verifies that the Generic Data Attributes are loaded on startup and that it doesn't safe an empty file, when the attributes haven't been loaded |
+| 3 | [NF30](https://github.com/DekaAthlos/TINF19C-ModellingWizard/issues/48) | This test verifies that the application toolbar is directly visible in the interface |
+| 4 | [NF40](https://github.com/DekaAthlos/TINF19C-ModellingWizard/issues/49) | This test verifies that the plugin opens in a proper size (not minimized) |
+| 5 | [NF60](https://github.com/DekaAthlos/TINF19C-ModellingWizard/issues/51) | This test verifies that the attributes-tables aren't resizable  |
+| 6 | [NF70](https://github.com/DekaAthlos/TINF19C-ModellingWizard/issues/52) | This test verifies that the unnecessary grey field in the header tab has been removed |
+| 7 | [F10](https://github.com/DekaAthlos/TINF19C-ModellingWizard/issues/55) | This test verifies that the link under help / manual forwards to the right manual |
+| 8 | [F20](https://github.com/DekaAthlos/TINF19C-ModellingWizard/issues/56) | This test verifies that the "Add to AML-File" Column is removed and the functionality is still given |
+| 9 | [F60](https://github.com/DekaAthlos/TINF19C-ModellingWizard/issues/59) | This test verifies that there are no empty rows (except the first one) possible in the class tables |
+| 10 | [F70](https://github.com/DekaAthlos/TINF19C-ModellingWizard/issues/60) | This test verifies that the "delete"-button works properly |
+| 11 | [BUG10](https://github.com/DekaAthlos/TINF19C-ModellingWizard/issues/5), [BUG20](https://github.com/DekaAthlos/TINF19C-ModellingWizard/issues/6), [BUG30](https://github.com/DekaAthlos/TINF19C-ModellingWizard/issues/7) | This test verifies that all errors coming from BUG10, BUG20 or BUG30 are handled by the program |
+| 12 | [BUG50](https://github.com/DekaAthlos/TINF19C-ModellingWizard/issues/28) | This test verifies that the "Vendor Name"-label is not replace with the pathname of an opened file  |
+| 13 | [BUG90](https://github.com/DekaAthlos/TINF19C-ModellingWizard/issues/35) | This test verifies that the explorer opens constantly when the user tries to save a file |
+| 14 | [BUG100](https://github.com/DekaAthlos/TINF19C-ModellingWizard/issues/36) | This test verifies that the libraries aren't deleted when the user cancels the process of loading new libraries |
 
 ## 7.2 Module Testreport <a name="ModuleTestreport"/>
 | Test-ID | PASS / FAIL | When failed: Observation | Tester |
