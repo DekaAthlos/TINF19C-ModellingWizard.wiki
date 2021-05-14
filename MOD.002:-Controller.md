@@ -23,6 +23,7 @@
 | ------------- |-------------|-------------|-------------|
 | V0.1 | 21.10.2020 | Phillip Tran | created|
 | V1.0 | 03.05.2021 | Phillip Tran | Fill document|
+| V1.1 | 14.05.2021 | Phillip Tran | Added Issue-Links|
 
 ***
 
@@ -122,16 +123,16 @@ Further and more detailed Tests can be found here: [[3](#Reference3)] and [[4](#
 ## 7.1 Module Testplan <a name="ModuleTestplan"/>
 | Test-ID | Requirement-ID | Test Specification (Description) |
 | ------------- |-------------|-------------|
-| 1 | F30 | This test verifies that it is possible to add Mechanical and Hydraulic Interfaces |
-| 2 | F40 | This test verifies that the CAEX output version of the exported AMLX-file is 3.0 |
-| 3 | F50 | This test verifies that the mandatory attributes are highlighted and checked before exporting a file |
-| 4 | F80 | This test verifies if it can pass the [AMLX Component Checker](https://amlcc.tarakos.de/) |
-| 5 | BUG60 | This test verifies that the "Device Name" and "Vendor Name" is given before the save dialog opens |
-| 6 | BUG70 | This test verifies that the current file is only cleared when the whole opening process has been finished |
-| 7 | BUG80 | This test verifies that it is possible to overwrite files |
-| 8 | BUG110 | This test verifies that it doesn't save an empty file after canceling the first save process |
-| 9 | BUG120 | This test verifies that it doesn't clear the content of the directory on save |
-| 10 | BUG130 | This test verifies if the added Role Class Libraries are all added to the AMLX file |
+| 1 | [F30](https://github.com/DekaAthlos/TINF19C-ModellingWizard/issues/57) | This test verifies that it is possible to add Mechanical and Hydraulic Interfaces |
+| 2 | [F40](https://github.com/DekaAthlos/TINF19C-ModellingWizard/issues/58) | This test verifies that the CAEX output version of the exported AMLX-file is 3.0 |
+| 3 | [F50](https://github.com/DekaAthlos/TINF19C-ModellingWizard/issues/12) | This test verifies that the mandatory attributes are highlighted and checked before exporting a file |
+| 4 | [F80](https://github.com/DekaAthlos/TINF19C-ModellingWizard/issues/13) | This test verifies if it can pass the [AMLX Component Checker](https://amlcc.tarakos.de/) |
+| 5 | [BUG60](https://github.com/DekaAthlos/TINF19C-ModellingWizard/issues/30) | This test verifies that the "Device Name" and "Vendor Name" is given before the save dialog opens |
+| 6 | [BUG70](https://github.com/DekaAthlos/TINF19C-ModellingWizard/issues/31) | This test verifies that the current file is only cleared when the whole opening process has been finished |
+| 7 | [BUG80](https://github.com/DekaAthlos/TINF19C-ModellingWizard/issues/34) | This test verifies that it is possible to overwrite files |
+| 8 | [BUG110](https://github.com/DekaAthlos/TINF19C-ModellingWizard/issues/44) | This test verifies that it doesn't save an empty file after canceling the first save process |
+| 9 | [BUG120](https://github.com/DekaAthlos/TINF19C-ModellingWizard/issues/43) | This test verifies that it doesn't clear the content of the directory on save |
+| 10 | [BUG130](https://github.com/DekaAthlos/TINF19C-ModellingWizard/issues/46) | This test verifies if the added Role Class Libraries are all added to the AMLX file |
 
 ## 7.2 Module Testreport <a name="ModuleTestreport"/>
 | Test-ID | PASS / FAIL | When failed: Observation | Tester |
